@@ -40,6 +40,7 @@ For every feature, bug fix, or non-trivial function:
 2. Write the failing test first. Confirm it fails for the right reason.
 3. Write the minimum code to make it pass.
 4. Invoke `verify-done` before reporting completion to the user.
+5. When tests or visual verification were run, write the durable report with `qa-report`.
 
 Do not say "tests should still pass" or "I'll add tests after." These phrases indicate
 the discipline was skipped. If you find yourself writing them, stop and write the test.

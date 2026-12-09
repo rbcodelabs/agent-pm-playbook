@@ -189,6 +189,7 @@ Skills provided by the `agentic-pm` plugin include:
 | `design-before-code` | Pre-implementation design gate — explore context, propose approaches, get approval before any code |
 | `test-first` | TDD iron law — RED test required before any production code, with rationalization counters |
 | `verify-done` | Verification gate — run the command, read the output, cite evidence before claiming done |
+| `qa-report` | Durable QA report — per-viewport results, real command counts, labeled screenshots, NOT VERIFIED list, saved via the configured reporting provider |
 | `architecture-review` | Read-only two-pass audit — architectural risk against the roadmap, then maintainability and code health |
 
 ---

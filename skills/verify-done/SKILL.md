@@ -102,25 +102,12 @@ If you only ran targeted tests in step 2, run the full suite here. Confirm the c
 
 ## Completion report format
 
-### Screenshot evidence delivery
+### QA report and screenshot evidence
 
-When screenshots are required, capturing them locally is not the same as
-delivering evidence. Publish them with the QA report through the configured
-reporting provider so its intended readers can view them. Machine-local paths,
-private vault embeds, and inaccessible preview links do not satisfy a shared
-report's evidence requirement. A local archive may remain an additional copy.
-
-Label each capture or group with the tested commit/version, capture date,
-environment (local, preview, or production), viewport, and relevant state.
-Local evidence never substitutes for required hosted verification.
-
-Read back the saved report and check that its images actually render for an
-authorized reader. Preserve access controls and exclude secrets or unrelated
-private data. If upload or display verification is unavailable, report
-**screenshot publication incomplete** separately from test results; do not
-claim the QA handoff complete or broaden access to make the images load.
-Use the reporting provider's supported upload workflow; for Compass Docs,
-consult the Compass skill's private image-upload instructions.
+Write the durable QA report with the `qa-report` skill. It covers where the report is saved,
+screenshot labels and delivery, the NOT VERIFIED list and read-back verification. Capturing
+screenshots locally is not delivering evidence; if publication or display checks are blocked,
+report **screenshot publication incomplete** separately from test results.
 
 After all checks pass, report:
 

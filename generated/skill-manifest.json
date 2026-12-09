@@ -294,6 +294,26 @@
         ],
         "examples": []
       }
+    },
+    "qa-report": {
+      "summary": "Write the durable QA report (per-viewport results, real command counts, labeled screenshots, NOT VERIFIED list, PR links) through the configured reporting provider and link it to the delivery Task",
+      "bodyPath": "skills/qa-report/SKILL.md",
+      "retrieval": {
+        "aliases": [
+          "qa report",
+          "write qa report",
+          "test report",
+          "verification report",
+          "screenshot evidence",
+          "pr qa summary"
+        ],
+        "intents": [
+          "I finished testing and need to record the results",
+          "publish my screenshots with the report",
+          "write up what I verified",
+          "add a QA summary to the pull request"
+        ]
+      }
     }
   }
 }

@@ -37,6 +37,7 @@ test("Compass cloud pack follows the v1 manifest and file contract", () => {
     "loop-workflow",
     "pm-coach",
     "pm-signal-synthesis",
+    "qa-report-workflow",
     "roadmap-workflow",
     "status-report-workflow",
   ];
@@ -107,4 +108,15 @@ test("status reporting is read-only and archives only in conversation history", 
   assert.match(contents, /conversation history/i);
   assert.match(contents, /only archive/i);
   assert.match(contents, /DATA UNAVAILABLE/);
+});
+
+test("QA report workflow saves a linked QA_REPORT Doc with private screenshots", () => {
+  const contents = readFileSync(join(packRoot, "skills/qa-report-workflow/SKILL.md"), "utf8");
+  assert.match(contents, /QA_REPORT/);
+  assert.match(contents, /link_task/);
+  assert.match(contents, /prepare_doc_image_upload/);
+  assert.match(contents, /NOT VERIFIED/);
+  assert.match(contents, /read the saved Doc/i);
+  assert.match(contents, /screenshot publication incomplete/);
+  assert.match(contents, /sole persistence layer/i);
 });
