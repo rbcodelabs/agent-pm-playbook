@@ -157,3 +157,4 @@ When done, report:
 3. **Gaps identified** — areas that need coverage but weren't testable with current approach
 4. **Bugs found** — any defects discovered while writing tests (separate from the original task)
 5. **Flaky risk** — any tests that may be timing-sensitive or environment-dependent
+6. **QA report** — write it with the `qa-report` skill (observed results, NOT VERIFIED list, screenshots) and state where it was saved
