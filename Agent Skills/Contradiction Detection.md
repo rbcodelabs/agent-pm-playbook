@@ -3,7 +3,7 @@
 > The skill of recognizing when new evidence directly conflicts with an existing claim anywhere in the Loop tree — an Opportunity framing, an Outcome, a Key Result reading, a Solution assumption, or a Test result — and surfacing that conflict explicitly, then carrying it up the tree, rather than silently absorbing the signal.
 
 **Layer:** 1 — Synthesis & Signal Processing
-**Companion:** [[Agentic PM — Agent Capability Framework]]
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md)
 
 ---
 
@@ -166,20 +166,20 @@ For each structural issue, describe what it is and what the PM should decide.
 
 ## Connected Skills
 
-[[Transcript Synthesis]] — Synthesis is where the raw material for contradiction detection comes from; synthesis quality determines whether contradictions are visible.
+[Transcript Synthesis](Transcript%20Synthesis.md) — Synthesis is where the raw material for contradiction detection comes from; synthesis quality determines whether contradictions are visible.
 
-[[Signal Clustering]] — Clustering is where accumulating counter-evidence patterns first become visible; a cluster of contradicting signals is a structural contradiction of the Opportunity it challenges.
+[Signal Clustering](Signal%20Clustering.md) — Clustering is where accumulating counter-evidence patterns first become visible; a cluster of contradicting signals is a structural contradiction of the Opportunity it challenges.
 
-[[Longitudinal Pattern Tracking]] — Contradiction detection over time requires knowing what was believed before; longitudinal tracking is what makes that history accessible across cycles.
+[Longitudinal Pattern Tracking](Longitudinal%20Pattern%20Tracking.md) — Contradiction detection over time requires knowing what was believed before; longitudinal tracking is what makes that history accessible across cycles.
 
-[[Opportunity Validation]] — When a contradiction is severe enough, it triggers re-validation of an existing Opportunity — is it still a real Opportunity given the counter-evidence?
+[Opportunity Validation](Opportunity%20Validation.md) — When a contradiction is severe enough, it triggers re-validation of an existing Opportunity — is it still a real Opportunity given the counter-evidence?
 
-[[Dead Ideas Tracking]] — Opportunities, Solutions, and Tests that have been contradicted out of the tree should be archived (not deleted) as dead ideas with the evidence that retired them.
+[Dead Ideas Tracking](Dead%20Ideas%20Tracking.md) — Opportunities, Solutions, and Tests that have been contradicted out of the tree should be archived (not deleted) as dead ideas with the evidence that retired them.
 
-[[Confidence Tagging]] — Contradictions should update confidence levels on affected Opportunities and Solutions; the mechanism for that update is confidence tagging.
+[Confidence Tagging](Confidence%20Tagging.md) — Contradictions should update confidence levels on affected Opportunities and Solutions; the mechanism for that update is confidence tagging.
 
-[[Escalation Calibration]] — Contradiction severity determines whether the agent escalates to the PM immediately or flags it in the next review; calibrating that threshold is an escalation question.
+[Escalation Calibration](Escalation%20Calibration.md) — Contradiction severity determines whether the agent escalates to the PM immediately or flags it in the next review; calibrating that threshold is an escalation question.
 
-[[Epistemic Self-Awareness]] — The meta-skill that underlies contradiction detection: the agent must be willing to challenge its own prior synthesis, not just new inputs.
+[Epistemic Self-Awareness](Epistemic%20Self-Awareness.md) — The meta-skill that underlies contradiction detection: the agent must be willing to challenge its own prior synthesis, not just new inputs.
 
 The `loop-workflow` skill covers all five Loop levels, and contradictions found here route to it.

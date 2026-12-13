@@ -3,7 +3,7 @@
 > Designing the cheapest Test that could falsify a Solution's riskiest assumption, with success and failure criteria written before it runs. The goal is meaningful signal, not the most rigorous or comprehensive Test available.
 
 **Layer:** 3 — Test & Assumption Reasoning
-**Companion:** [[Agentic PM — Agent Capability Framework]]
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md)
 **Structure:** `guides/the-loop.md`. A Test (`TST-n`) hangs off exactly one Solution (`SOL-n`), is scoped to one assumption of that Solution, and its result is logged against the KR the Solution is trying to move.
 
 ---
@@ -80,7 +80,7 @@ The strong output includes the key elements: a specific Solution and assumption,
 
 **Testing the wrong assumption.** The agent designs a minimal Test, but tests a low-stakes assumption while the riskiest assumption on the Solution goes untested. Minimalism without assumption ranking produces efficient Tests of unimportant questions.
 
-**Criteria written after the fact.** The Test runs, the number comes in, and only then does anyone decide what it means. A Test whose success and failure criteria were not fixed beforehand cannot falsify anything. See [[Null Hypothesis Awareness]].
+**Criteria written after the fact.** The Test runs, the number comes in, and only then does anyone decide what it means. A Test whose success and failure criteria were not fixed beforehand cannot falsify anything. See [Null Hypothesis Awareness](Null%20Hypothesis%20Awareness.md).
 
 **Test with no Solution.** The agent designs a clever Test of a general curiosity ("do users like dark mode?") that hangs off no Solution assumption. By the tree's rules this is not a Test; it is research, and belongs with the evidence on an Opportunity.
 
@@ -129,9 +129,9 @@ The strong output includes the key elements: a specific Solution and assumption,
 
 ## Connected Skills
 
-- [[Assumption Decomposition]] — provides the ranked assumption list on a Solution that determines which assumption to test first
-- [[Null Hypothesis Awareness]] — ensures the minimal Test is designed so it could actually fail
-- [[Result Interpretation]] — reads the outcome of the minimal Test without over-claiming and carries it up the tree
-- [[Tree Health Checks]] — tracks whether each KR's candidate Solutions are generating Tests at appropriate velocity
-- [[Dead Ideas Tracking]] — captures what was learned when a minimal Test retires a Solution
-- [[Escalation Calibration]] — determines when a minimal Test result is ambiguous enough to require escalation before deciding to continue or archive
+- [Assumption Decomposition](Assumption%20Decomposition.md) — provides the ranked assumption list on a Solution that determines which assumption to test first
+- [Null Hypothesis Awareness](Null%20Hypothesis%20Awareness.md) — ensures the minimal Test is designed so it could actually fail
+- [Result Interpretation](Result%20Interpretation.md) — reads the outcome of the minimal Test without over-claiming and carries it up the tree
+- [Tree Health Checks](Tree%20Health%20Checks.md) — tracks whether each KR's candidate Solutions are generating Tests at appropriate velocity
+- [Dead Ideas Tracking](Dead%20Ideas%20Tracking.md) — captures what was learned when a minimal Test retires a Solution
+- [Escalation Calibration](Escalation%20Calibration.md) — determines when a minimal Test result is ambiguous enough to require escalation before deciding to continue or archive

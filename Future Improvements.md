@@ -18,35 +18,35 @@ Replaces the separate OKR and OST pair with a single goal-to-learning tree: Oppo
 ### How to Use the Agents
 **Added:** 2026-05-15
 A human-readable guide to all six agents — what each one does, when to invoke it, example natural language invocations, how orchestration and parallel execution work, and the team handoff workflow. Replaces the tool-use-only documentation that previously existed.
-**File:** [[How to Use the Agents]]
+**File:** [How to Use the Agents](How%20to%20Use%20the%20Agents.md)
 
 ---
 
 ### Signal Ledger Template *(was High Priority #1)*
 **Added:** 2026-05-15
 Full signal ledger artifact with tool-agnostic schema, copy-paste entry template, severity definitions, week-to-week workflow, and three tool implementations (JPD + Jira, Linear + Obsidian, Markdown-only). Linked from Section 3.2 and from the Longitudinal Pattern Tracking skill doc.
-**File:** [[Signal Ledger]]
+**File:** [Signal Ledger](Signal%20Ledger.md)
 
 ---
 
 ### PM Tool Integration Guide *(new — was implicit gap in Section 4)*
 **Added:** 2026-05-15
 Full tool mapping for the five Loop levels (plus Roadmap Items and the signal layer) across the supported stacks. JPD + Jira: Insights as the signal ledger layer, Opportunity/Outcome/Solution/Test issue types with an interim Key Result mapping, status workflows, Test issue template, JPD automation rules, and an explicit Insights vs. Learnings distinction. Compass: native-object mapping with the parent chain preserved. Linear + Obsidian: label and project mapping, the Loop tree doc as source of truth in Obsidian, Linear issue conventions, signal handoff protocol. Markdown-only: file structure, stable IDs, inline status/confidence tagging, weekly 10-minute review. Replaces and greatly expands Section 4 of the main playbook.
-**File:** [[PM Tool Integration Guide]]
+**File:** [PM Tool Integration Guide](PM%20Tool%20Integration%20Guide.md)
 
 ---
 
 ### Discovery Health Metrics *(new)*
 **Added:** 2026-05-15
 Diagnostic metrics for a healthy discovery practice across four categories: cadence (synthesis frequency, ledger gaps, tree freshness), coverage (segment diversity, source type diversity, opportunity freshness, unmapped signal rate), evidence quality (confidence floor, verbatim coverage, Test coverage, stale Test flag), and honesty indicators (kill rate, confidence distribution, solution count per KR). Includes a monthly health check agent prompt. Partially addresses High Priority #2 (evidence thresholds for build commitment).
-**File:** [[Discovery Health Metrics]]
+**File:** [Discovery Health Metrics](Discovery%20Health%20Metrics.md)
 
 ---
 
 ### Continuous Feedback Streams *(new)*
 **Added:** 2026-05-15
 Covers the two compounding sourcing problems: no warm participant pool and no synthesis rhythm for passive feedback. Drip vs. interview synthesis comparison, hybrid time-plus-volume synthesis trigger (weekly triage, full synthesis at 20+ responses or 2-week floor), signal ledger logging conventions for stream signals, contextual trigger and follow-up prompt techniques for improving richness, continuous recruiting habit, participant pool schema, re-interview cadence, and converting feedback respondents to warm interview candidates.
-**File:** [[Continuous Feedback Streams]]
+**File:** [Continuous Feedback Streams](Continuous%20Feedback%20Streams.md)
 
 ---
 
@@ -54,7 +54,7 @@ Covers the two compounding sourcing problems: no warm participant pool and no sy
 
 ### ~~1. "When Have We Discovered Enough to Build?" Framework~~ ✅ Done
 **Added:** 2026-05-15
-Fully resolved by [[Progressive Investment Framework]]. The doc replaces the binary "are we ready to build?" question with a five-stage progressive investment model (Exploring, Validating, Testing, Building, Scaling). Each stage has an explicit question being answered, evidence threshold to enter, investment ceiling, and exit condition. Includes full Test type vocabulary (fake door, concierge, prototype, A/B, staged rollout) with examples, specific transition gate checklists, and holding-the-line language for both stakeholder pressure and engineer pressure. Includes an agent prompt for gate readiness assessment and full tool status mapping for JPD and Linear.
+Fully resolved by [Progressive Investment Framework](Progressive%20Investment%20Framework.md). The doc replaces the binary "are we ready to build?" question with a five-stage progressive investment model (Exploring, Validating, Testing, Building, Scaling). Each stage has an explicit question being answered, evidence threshold to enter, investment ceiling, and exit condition. Includes full Test type vocabulary (fake door, concierge, prototype, A/B, staged rollout) with examples, specific transition gate checklists, and holding-the-line language for both stakeholder pressure and engineer pressure. Includes an agent prompt for gate readiness assessment and full tool status mapping for JPD and Linear.
 
 ---
 
@@ -75,7 +75,7 @@ Fully resolved by [[Progressive Investment Framework]]. The doc replaces the bin
 ### 16. Test-Cost Economics Are Hardcoded to Human-Team Build Costs
 
 **Added:** 2026-09-13 · **Status:** Proposal — not yet doctrine
-**Area:** [[Progressive Investment Framework]], [[Test Minimalism]], `skills/investment-gate`, `skills/experiment-workflow` (skill id unchanged; it covers the Test level)
+**Area:** [Progressive Investment Framework](Progressive%20Investment%20Framework.md), [Test Minimalism](Agent%20Skills/Test%20Minimalism.md), `skills/investment-gate`, `skills/experiment-workflow` (skill id unchanged; it covers the Test level)
 
 **Gap:** The Progressive Investment Framework is an arbitrage on a ratio — *cost of information* vs. *cost of building*. The principle is sound. But every rung of the Test ladder is priced in **absolute human-team time units** rather than as a ratio to build cost, so the ladder is frozen at the prices that held when it was written:
 
@@ -137,7 +137,7 @@ Three of the four cells currently receive treatment designed for the fourth.
 
 **Open questions for review:**
 - Who assigns cost-of-wrong, and at what point? Self-assessed by the PM invites optimism bias toward "low, just build it."
-- Does the carrying-cost term need its own health metric in [[Discovery Health Metrics]] — e.g. shipped-surface-per-validated-outcome — to catch the failure mode this unlocks?
+- Does the carrying-cost term need its own health metric in [Discovery Health Metrics](Discovery%20Health%20Metrics.md) — e.g. shipped-surface-per-validated-outcome — to catch the failure mode this unlocks?
 - Should `approved_build_policy` projects get the 2×2 automatically, given they have already repriced delivery?
 
 ---

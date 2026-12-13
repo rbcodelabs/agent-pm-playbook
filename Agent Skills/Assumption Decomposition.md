@@ -3,7 +3,7 @@
 > For any candidate Solution, mapping the complete set of assumptions that must be true for it to move its parent Key Result — ranked by the risk that each assumption is wrong multiplied by the impact of being wrong, with the riskiest named so it can become the next Test.
 
 **Layer:** 3 — Test & Assumption Reasoning
-**Companion:** [[Agentic PM — Agent Capability Framework]]
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md)
 
 ---
 
@@ -119,13 +119,13 @@ The annotated risk levels, the kill-risk vs. drag-risk distinction, the named ri
 
 ## Connected Skills
 
-- [[Opportunity Validation]] — validates that the Opportunity is real before assumption mapping a Solution that claims to capture it
-- [[Test Minimalism]] — determines how to test the riskiest assumption on the map with the smallest possible Test
-- [[Null Hypothesis Awareness]] — ensures the Test of the riskiest assumption is designed so it could actually fail
-- [[Result Interpretation]] — reads the outcome of a Test accurately and carries it up to Solution confidence
-- [[Evidence Attribution]] — tracks which evidence supports or challenges each mapped assumption, on the Solution or Test it bears on
-- [[Confidence Tagging]] — assigns appropriate confidence levels to each assumption based on current evidence
-- [[Bias Detection]] — catches when the assumption map is systematically skipping uncomfortable categories
-- [[Epistemic Self-Awareness]] — enables the agent to flag when it lacks the domain knowledge to assess feasibility or viability assumptions
+- [Opportunity Validation](Opportunity%20Validation.md) — validates that the Opportunity is real before assumption mapping a Solution that claims to capture it
+- [Test Minimalism](Test%20Minimalism.md) — determines how to test the riskiest assumption on the map with the smallest possible Test
+- [Null Hypothesis Awareness](Null%20Hypothesis%20Awareness.md) — ensures the Test of the riskiest assumption is designed so it could actually fail
+- [Result Interpretation](Result%20Interpretation.md) — reads the outcome of a Test accurately and carries it up to Solution confidence
+- [Evidence Attribution](Evidence%20Attribution.md) — tracks which evidence supports or challenges each mapped assumption, on the Solution or Test it bears on
+- [Confidence Tagging](Confidence%20Tagging.md) — assigns appropriate confidence levels to each assumption based on current evidence
+- [Bias Detection](Bias%20Detection.md) — catches when the assumption map is systematically skipping uncomfortable categories
+- [Epistemic Self-Awareness](Epistemic%20Self-Awareness.md) — enables the agent to flag when it lacks the domain knowledge to assess feasibility or viability assumptions
 
 The workflow that sequences these steps is the `loop-workflow` skill, which covers all five levels of the Loop tree.

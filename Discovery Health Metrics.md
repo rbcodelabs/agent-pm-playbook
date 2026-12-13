@@ -2,7 +2,7 @@
 
 > Diagnostics for your discovery practice and the health of its [Loop tree](guides/the-loop.md) (Opportunity → Outcome → KR → Solution → Test). These metrics answer "is my habit healthy?" not "am I a good PM?"
 
-**Part of:** [[Agentic PM Playbook]]
+**Part of:** [Agentic PM Playbook](Agentic%20PM%20Playbook.md)
 **Last updated:** 2026-05-15
 
 ---
@@ -142,7 +142,7 @@ Current Loop tree (with IDs): [PASTE]
 
 ## Connection to the Signal Ledger
 
-Most of these metrics are only computable if the [[Signal Ledger]] is being maintained with discipline. Without dated, consistently structured entries, cadence and coverage metrics require manual reconstruction from memory. The ledger turns health checking from a subjective impression into a queryable audit.
+Most of these metrics are only computable if the [Signal Ledger](Signal%20Ledger.md) is being maintained with discipline. Without dated, consistently structured entries, cadence and coverage metrics require manual reconstruction from memory. The ledger turns health checking from a subjective impression into a queryable audit.
 
 Specifically:
 - **Cadence metrics** require dated entries. No dates, no cadence data.
@@ -157,10 +157,10 @@ If the health check prompt is returning vague results, the problem is usually le
 
 ## See Also
 
-[[Signal Ledger]] — the artifact that makes most of these metrics computable.
+[Signal Ledger](Signal%20Ledger.md) — the artifact that makes most of these metrics computable.
 
-[[Continuous Feedback Streams]] — the infrastructure that feeds synthesis sessions.
+[Continuous Feedback Streams](Continuous%20Feedback%20Streams.md) — the infrastructure that feeds synthesis sessions.
 
-[[Longitudinal Pattern Tracking]] — how trends across the ledger surface Opportunity momentum and staleness.
+[Longitudinal Pattern Tracking](Agent%20Skills/Longitudinal%20Pattern%20Tracking.md) — how trends across the ledger surface Opportunity momentum and staleness.
 
-[[Agentic PM Playbook]] — the full continuous discovery workflow these metrics support.
+[Agentic PM Playbook](Agentic%20PM%20Playbook.md) — the full continuous discovery workflow these metrics support.

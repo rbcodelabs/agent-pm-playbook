@@ -3,7 +3,7 @@
 > The skill of reframing the same finding, evidence, or tree state (Opportunity, Outcome, KR, Solution, Test) for different stakeholder audiences — shifting vocabulary, emphasis, and implied decision without altering the underlying finding or its confidence level.
 
 **Layer:** 4 — Judgment, Escalation & Metacognition
-**Companion:** [[Agentic PM — Agent Capability Framework]] · [The Loop](../guides/the-loop.md)
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md) · [The Loop](../guides/the-loop.md)
 
 ---
 
@@ -96,9 +96,9 @@ Each version is accurate and carries the same confidence at each level (Opportun
 
 ## Connected Skills
 
-[[Epistemic Self-Awareness]] — recognizing when a finding cannot be translated without losing critical nuance
-[[Confidence Tagging]] — confidence levels are a property of the finding that must survive translation
-[[Opportunity Validation]] — validated Opportunities are the primary candidates for multi-audience translation
-[[Escalation Calibration]] — knowing when a finding is too complex to translate without PM involvement
-[[Proactive Surfacing]] — sometimes the right translation is surfacing something unprompted to the right audience at the right moment
-[[Result Interpretation]] — Test results often need to be translated for non-PM audiences who care about the Outcome
+[Epistemic Self-Awareness](Epistemic%20Self-Awareness.md) — recognizing when a finding cannot be translated without losing critical nuance
+[Confidence Tagging](Confidence%20Tagging.md) — confidence levels are a property of the finding that must survive translation
+[Opportunity Validation](Opportunity%20Validation.md) — validated Opportunities are the primary candidates for multi-audience translation
+[Escalation Calibration](Escalation%20Calibration.md) — knowing when a finding is too complex to translate without PM involvement
+[Proactive Surfacing](Proactive%20Surfacing.md) — sometimes the right translation is surfacing something unprompted to the right audience at the right moment
+[Result Interpretation](Result%20Interpretation.md) — Test results often need to be translated for non-PM audiences who care about the Outcome

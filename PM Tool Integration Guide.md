@@ -1,9 +1,9 @@
 # PM Tool Integration Guide
 
-> A practical reference for mapping the full Loop workflow (Opportunity, Outcome, Key Result, Solution, Test, with Roadmap Items hanging off Solutions) into your PM tool stack. The structure itself is defined in the [Loop guide](guides/the-loop.md); this guide only maps it to tools. It replaces and expands Section 4 of the [[Agentic PM Playbook]].
+> A practical reference for mapping the full Loop workflow (Opportunity, Outcome, Key Result, Solution, Test, with Roadmap Items hanging off Solutions) into your PM tool stack. The structure itself is defined in the [Loop guide](guides/the-loop.md); this guide only maps it to tools. It replaces and expands Section 4 of the [Agentic PM Playbook](Agentic%20PM%20Playbook.md).
 
 **Last updated:** 2026-10-01
-**See also:** [[Signal Ledger]], [[Agentic PM — Agent Capability Framework]], [[How to Use the Agents]], [The Loop](guides/the-loop.md)
+**See also:** [Signal Ledger](Signal%20Ledger.md), [Agentic PM — Agent Capability Framework](Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md), [How to Use the Agents](How%20to%20Use%20the%20Agents.md), [The Loop](guides/the-loop.md)
 
 > **Legacy terminology.** Earlier versions of this guide used the OKR-then-OST model (Objective, Desired Outcome, Experiment). In Loop, Objective and Desired Outcome are one **Outcome**, Experiment is a **Test**, and the Opportunity is the tree's root. Legacy terms appear below only in migration notes, skill ids, capability keys, and provider-native object names (for example a tool's own "Objective" type), and each is flagged where it appears.
 
@@ -48,7 +48,7 @@ Jira Product Discovery (JPD) is the most native fit for the discovery levels; Ji
 | Solution | JPD Solution (issue type) with a parent link to a Key Result | Keep at least 3 per KR until assumption testing narrows the field. Because JPD hierarchy is shallow, store the parent KR in a link field and mirror its ID in a `Parent ID` field. |
 | Test | JPD Test (issue type), child of a Solution | Use the Test field template below. Link results via the Learnings tab. |
 | Roadmap Item / build items | JPD delivery ideas and Jira stories and tasks | Admit only after the Solution clears its investment gate; link to the Solution before moving to a sprint. |
-| Signals | JPD Insights | The signal ledger lives here. See [[Signal Ledger]] for tagging convention. |
+| Signals | JPD Insights | The signal ledger lives here. See [Signal Ledger](Signal%20Ledger.md) for tagging convention. |
 
 If your JPD is configured with a single generic Ideas type, use the labels `opportunity`, `outcome`, `key-result`, `solution`, and `test` plus the `Parent ID` field to carry the level and parent chain.
 
@@ -72,7 +72,7 @@ Every Insight logged in JPD should carry these fields. This is your signal ledge
 | Segment | Customer segment name (match your standard segmentation) |
 | Severity | `high`, `medium`, `low` |
 | Tree mapping | Linked Opportunity (or, when specific, the Solution or Test it bears on) |
-| Confidence | `high`, `medium`, `low`, `hypothesis`; use the [[Signal Ledger]] confidence criteria |
+| Confidence | `high`, `medium`, `low`, `hypothesis`; use the [Signal Ledger](Signal%20Ledger.md) confidence criteria |
 
 Never log an Insight without a source type and segment. An unattributed signal is not evidence.
 
@@ -325,7 +325,7 @@ Linear: PROJ-61
 
 Linear has no native signal capture. Use this handoff protocol:
 
-1. Log all raw signals in `Discovery/Signal Ledger.md` in Obsidian, using the standard synthesis format from the [[Signal Ledger]] doc.
+1. Log all raw signals in `Discovery/Signal Ledger.md` in Obsidian, using the standard synthesis format from the [Signal Ledger](Signal%20Ledger.md) doc.
 2. When a signal cluster reaches medium confidence (2+ independent sources, consistent underlying need, named segment), create the Linear Opportunity issue.
 3. In the Linear issue description, back-reference the ledger entry by session date.
 4. In the Obsidian ledger entry, forward-reference the Linear issue ID.
@@ -429,7 +429,7 @@ Raw signal capture is high-frequency and messy — you want zero friction when l
 
 **Repo (bridged, team-visible):**
 - Structured Signal Ledger entries (one per synthesis session, post-synthesis)
-- These follow the [[Signal Ledger]] schema and are safe to commit once complete
+- These follow the [Signal Ledger](Signal%20Ledger.md) schema and are safe to commit once complete
 
 The workflow: capture raw signals in `Discovery/` in Obsidian. After synthesis, write the structured ledger entry into `product/signals/Signal Ledger.md` (which is bridged to the repo). The structured entry is what the team sees; the raw notes stay in your vault.
 
@@ -530,13 +530,13 @@ These apply regardless of tool stack.
 
 **Dead branches get archived, not deleted.** A killed Solution or archived Opportunity is a learning. Delete it and you lose the institutional memory of what you tried and why it didn't work. Archive with a one-sentence reason.
 
-**Tree health checks are tool-agnostic.** Run the tree health check from the [[Agentic PM — Agent Capability Framework]] monthly across all five levels, regardless of which tool you use. The questions are the same; the interface to answer them is the only thing that differs.
+**Tree health checks are tool-agnostic.** Run the tree health check from the [Agentic PM — Agent Capability Framework](Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md) monthly across all five levels, regardless of which tool you use. The questions are the same; the interface to answer them is the only thing that differs.
 
 ---
 
 ## See Also
 
-- [[Signal Ledger]]
-- [[Agentic PM Playbook]]
-- [[Agentic PM — Agent Capability Framework]]
-- [[How to Use the Agents]]
+- [Signal Ledger](Signal%20Ledger.md)
+- [Agentic PM Playbook](Agentic%20PM%20Playbook.md)
+- [Agentic PM — Agent Capability Framework](Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md)
+- [How to Use the Agents](How%20to%20Use%20the%20Agents.md)

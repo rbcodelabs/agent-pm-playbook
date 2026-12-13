@@ -3,7 +3,7 @@
 > The discipline of requiring every Opportunity, and every Solution and Test that leans on evidence, to trace back to specific, named customer signals — and the agent's practice of enforcing that standard and flagging records that can't meet it.
 
 **Layer:** 2 — Tree Integrity & Maintenance
-**Companion:** [[Agentic PM — Agent Capability Framework]]
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md)
 
 ---
 
@@ -100,11 +100,11 @@ Agent response: "I can't register this as an Opportunity yet — the evidence ne
 
 The agent should apply this taxonomy in its output so PMs can see the evidence quality for each source, not just whether sources exist.
 
-**Build a bi-weekly attribution audit into the health check.** The [[Tree Health Checks]] cadence should include a scan, across all five levels, for Opportunities, Solutions, and Tests with degraded or inaccessible source trails. A link to a deleted spreadsheet is not attribution. An Opportunity last updated six months ago should be flagged for source verification, and the audit should confirm no raw signal is parked on a KR.
+**Build a bi-weekly attribution audit into the health check.** The [Tree Health Checks](Tree%20Health%20Checks.md) cadence should include a scan, across all five levels, for Opportunities, Solutions, and Tests with degraded or inaccessible source trails. A link to a deleted spreadsheet is not attribution. An Opportunity last updated six months ago should be flagged for source verification, and the audit should confirm no raw signal is parked on a KR.
 
 **Train on deliberate ambiguity.** Create test cases where the attribution is technically present but practically useless (e.g., "Interview, Q1 2026" with no further detail). Train the agent to reject these as insufficient and ask for the specifics that would make the attribution checkable.
 
-**Tie the attribution standard to confidence tagging.** The [[Confidence Tagging]] output for any Opportunity or Solution should include an explicit evidence quality assessment. This connects attribution to the downstream outputs the PM uses to make prioritization decisions — making evidence quality visible, not just recorded.
+**Tie the attribution standard to confidence tagging.** The [Confidence Tagging](Confidence%20Tagging.md) output for any Opportunity or Solution should include an explicit evidence quality assessment. This connects attribution to the downstream outputs the PM uses to make prioritization decisions — making evidence quality visible, not just recorded.
 
 ## Sample Prompts
 
@@ -119,18 +119,18 @@ The agent should apply this taxonomy in its output so PMs can see the evidence q
 
 ## Connected Skills
 
-[[Opportunity Validation]] — Evidence attribution is the enforcement mechanism for one of the three validation criteria: the two-source rule. Validation sets the standard; attribution maintains the records that determine whether the standard is met.
+[Opportunity Validation](Opportunity%20Validation.md) — Evidence attribution is the enforcement mechanism for one of the three validation criteria: the two-source rule. Validation sets the standard; attribution maintains the records that determine whether the standard is met.
 
-[[Transcript Synthesis]] — Synthesis is where verbatim quotes and behavioral observations are extracted from raw customer conversations. Strong synthesis produces the raw material for evidence attribution.
+[Transcript Synthesis](Transcript%20Synthesis.md) — Synthesis is where verbatim quotes and behavioral observations are extracted from raw customer conversations. Strong synthesis produces the raw material for evidence attribution.
 
-[[Signal Clustering]] — Clustering multiple signals is how evidence from multiple sources gets mapped to a single Opportunity. Attribution then requires that the cluster's sources be specific and traceable.
+[Signal Clustering](Signal%20Clustering.md) — Clustering multiple signals is how evidence from multiple sources gets mapped to a single Opportunity. Attribution then requires that the cluster's sources be specific and traceable.
 
-[[Confidence Tagging]] — Evidence quality is the primary input to confidence tagging for Opportunities and Solutions. An Opportunity backed by two Tier 1 sources from different segments should carry higher confidence than one backed by a single support ticket cluster.
+[Confidence Tagging](Confidence%20Tagging.md) — Evidence quality is the primary input to confidence tagging for Opportunities and Solutions. An Opportunity backed by two Tier 1 sources from different segments should carry higher confidence than one backed by a single support ticket cluster.
 
-[[Tree Health Checks]] — Health checks include an attribution audit as a standard component. Evidence attribution defines what the audit is checking for.
+[Tree Health Checks](Tree%20Health%20Checks.md) — Health checks include an attribution audit as a standard component. Evidence attribution defines what the audit is checking for.
 
-[[Bias Detection]] — When auditing attribution, the agent may notice that all sources come from the same user segment, the same research method, or the same time period. That's a bias signal — and it requires the [[Bias Detection]] skill to evaluate whether it represents a systematic gap.
+[Bias Detection](Bias%20Detection.md) — When auditing attribution, the agent may notice that all sources come from the same user segment, the same research method, or the same time period. That's a bias signal — and it requires the [Bias Detection](Bias%20Detection.md) skill to evaluate whether it represents a systematic gap.
 
-[[Epistemic Self-Awareness]] — The underlying disposition that makes attribution enforcement possible: the agent must know that "I believe this is true" and "I have evidence this is true" are different claims, and must be willing to require the latter even when the PM is confident.
+[Epistemic Self-Awareness](Epistemic%20Self-Awareness.md) — The underlying disposition that makes attribution enforcement possible: the agent must know that "I believe this is true" and "I have evidence this is true" are different claims, and must be willing to require the latter even when the PM is confident.
 
 The `loop-workflow` skill covers the Loop tree, including the Opportunity, Solution, and Test levels where this skill's attribution rules apply.
