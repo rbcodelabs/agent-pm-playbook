@@ -4,7 +4,7 @@
 > and reporting clearly enough that the PM can correct any call in seconds.
 
 **Layer:** 4 — Judgment, Escalation & Metacognition
-**Companion:** [[Agentic PM — Agent Capability Framework]] · [[Autonomy Policy]] · [The Loop](../guides/the-loop.md)
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md) · [Autonomy Policy](../Autonomy%20Policy.md) · [The Loop](../guides/the-loop.md)
 
 ---
 
@@ -145,9 +145,9 @@ whether it may update confidence, or records the result without propagating it.
 
 ## Connected Skills
 
-[[Confidence Tagging]] — confidence travels with the decision; it doesn't block it
-[[Epistemic Self-Awareness]] — knowing which parts of a call are inference, so the report can mark them
-[[Proactive Surfacing]] — flagging what the PM should know, alongside the work already done
-[[Opportunity Validation]] — adding and tagging Opportunities is act-and-report
-[[Result Interpretation]] — the agent makes the call and records its confidence
-[[Dead Ideas Tracking]] — archiving a branch with work behind it is one of the few ask-first actions
+[Confidence Tagging](Confidence%20Tagging.md) — confidence travels with the decision; it doesn't block it
+[Epistemic Self-Awareness](Epistemic%20Self-Awareness.md) — knowing which parts of a call are inference, so the report can mark them
+[Proactive Surfacing](Proactive%20Surfacing.md) — flagging what the PM should know, alongside the work already done
+[Opportunity Validation](Opportunity%20Validation.md) — adding and tagging Opportunities is act-and-report
+[Result Interpretation](Result%20Interpretation.md) — the agent makes the call and records its confidence
+[Dead Ideas Tracking](Dead%20Ideas%20Tracking.md) — archiving a branch with work behind it is one of the few ask-first actions

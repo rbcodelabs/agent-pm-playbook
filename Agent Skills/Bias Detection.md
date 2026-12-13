@@ -3,7 +3,7 @@
 > The skill of recognizing when the discovery corpus, synthesis process, or agent's own reasoning is systematically skewed in ways that would distort the Opportunity landscape and the tree built on it — and flagging it before it compounds downstream.
 
 **Layer:** 4 — Judgment, Escalation & Metacognition
-**Companion:** [[Agentic PM — Agent Capability Framework]] · [The Loop](../guides/the-loop.md)
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md) · [The Loop](../guides/the-loop.md)
 
 ---
 
@@ -98,10 +98,10 @@ The second version gives the PM everything they need to weigh the synthesis appr
 
 ## Connected Skills
 
-[[Signal Clustering]] — the stage where corpus bias most directly shapes outputs
-[[Transcript Synthesis]] — where sampling patterns in the corpus are first encountered
-[[Confidence Tagging]] — corpus bias is a primary driver of confidence downgrades
-[[Longitudinal Pattern Tracking]] — temporal bias (recent vs. historical signal) is a specific bias type to track
-[[Epistemic Self-Awareness]] — detecting the agent's own synthesis bias requires meta-level reasoning
-[[Opportunity Validation]] — bias-flagged Opportunities need validation before a Solution under them advances
-[[Contradiction Detection]] — contradictions can be a symptom of corpus bias rather than genuine ambiguity
+[Signal Clustering](Signal%20Clustering.md) — the stage where corpus bias most directly shapes outputs
+[Transcript Synthesis](Transcript%20Synthesis.md) — where sampling patterns in the corpus are first encountered
+[Confidence Tagging](Confidence%20Tagging.md) — corpus bias is a primary driver of confidence downgrades
+[Longitudinal Pattern Tracking](Longitudinal%20Pattern%20Tracking.md) — temporal bias (recent vs. historical signal) is a specific bias type to track
+[Epistemic Self-Awareness](Epistemic%20Self-Awareness.md) — detecting the agent's own synthesis bias requires meta-level reasoning
+[Opportunity Validation](Opportunity%20Validation.md) — bias-flagged Opportunities need validation before a Solution under them advances
+[Contradiction Detection](Contradiction%20Detection.md) — contradictions can be a symptom of corpus bias rather than genuine ambiguity

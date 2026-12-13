@@ -2,7 +2,7 @@
 
 > A practical guide to working with the virtual product team. No code required.
 
-The playbook ships six specialized agents, each with a defined role and tools. All follow one rule: act, then report. They ask you first only before something irreversible: destroying work, reaching customers, shipping to production, or spending money or people's time ([[Autonomy Policy]]). This page covers who they are, when to use them, and what to say.
+The playbook ships six specialized agents, each with a defined role and tools. All follow one rule: act, then report. They ask you first only before something irreversible: destroying work, reaching customers, shipping to production, or spending money or people's time ([Autonomy Policy](Autonomy%20Policy.md)). This page covers who they are, when to use them, and what to say.
 
 ---
 
@@ -232,4 +232,4 @@ The order isn't strict, but it explains why the engineer hands architectural dec
 
 ---
 
-*See also: [[README]], [[Agentic PM Playbook]], [[Agentic PM — Agent Capability Framework]]*
+*See also: [README](README.md), [Agentic PM Playbook](Agentic%20PM%20Playbook.md), [Agentic PM — Agent Capability Framework](Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md)*

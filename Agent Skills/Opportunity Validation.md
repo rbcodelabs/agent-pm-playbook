@@ -3,7 +3,7 @@
 > The gatekeeper skill for tree quality at its root: determining whether a candidate Opportunity represents a genuine customer need or a stakeholder desire dressed up as discovery.
 
 **Layer:** 2 — Tree Integrity & Maintenance
-**Companion:** [[Agentic PM — Agent Capability Framework]]
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md)
 **Structure:** `guides/the-loop.md`. The Opportunity (`OPP-n`) is the root of the tree. Outcomes, KRs, Solutions and Tests all trace back to one.
 
 ---
@@ -113,18 +113,18 @@ Teams with strong Opportunity validation have trees where every root can point t
 
 ## Connected Skills
 
-[[Evidence Attribution]] — The implementation layer for the evidence requirements Opportunity validation sets. Validation sets the standard; evidence attribution enforces the sourcing discipline across the full tree, including keeping signals on Opportunities and off KRs.
+[Evidence Attribution](Evidence%20Attribution.md) — The implementation layer for the evidence requirements Opportunity validation sets. Validation sets the standard; evidence attribution enforces the sourcing discipline across the full tree, including keeping signals on Opportunities and off KRs.
 
-[[Transcript Synthesis]] — Where raw customer signals become candidate Opportunities. The quality of synthesis directly determines what gets submitted for validation.
+[Transcript Synthesis](Transcript%20Synthesis.md) — Where raw customer signals become candidate Opportunities. The quality of synthesis directly determines what gets submitted for validation.
 
-[[Signal Clustering]] — Clustering multiple signals into an Opportunity theme is how the two-source standard gets met. Weak clustering produces single-source Opportunities that look like patterns.
+[Signal Clustering](Signal%20Clustering.md) — Clustering multiple signals into an Opportunity theme is how the two-source standard gets met. Weak clustering produces single-source Opportunities that look like patterns.
 
-[[Contradiction Detection]] — A validated Opportunity may later be challenged by new evidence. Contradiction detection handles the ongoing monitoring that validation handles at entry.
+[Contradiction Detection](Contradiction%20Detection.md) — A validated Opportunity may later be challenged by new evidence. Contradiction detection handles the ongoing monitoring that validation handles at entry.
 
-[[Tree Health Checks]] — The broader audit skill that includes Opportunity validation status, weak-evidence follow-through and Outcome fit as health signals to monitor.
+[Tree Health Checks](Tree%20Health%20Checks.md) — The broader audit skill that includes Opportunity validation status, weak-evidence follow-through and Outcome fit as health signals to monitor.
 
-[[Confidence Tagging]] — Every validated Opportunity should carry a confidence level based on evidence strength. Validation determines eligibility; confidence tagging quantifies certainty.
+[Confidence Tagging](Confidence%20Tagging.md) — Every validated Opportunity should carry a confidence level based on evidence strength. Validation determines eligibility; confidence tagging quantifies certainty.
 
-[[Bias Detection]] — Opportunity validation checks individual entries; bias detection asks whether the collection of validated Opportunities is systematically skewed toward certain user segments or research methods.
+[Bias Detection](Bias%20Detection.md) — Opportunity validation checks individual entries; bias detection asks whether the collection of validated Opportunities is systematically skewed toward certain user segments or research methods.
 
-[[Escalation Calibration]] — Opportunity entry is reversible, so the agent resolves ambiguous cases itself: it reframes, tags confidence, records the Opportunity, and reports the call so the PM can correct it.
+[Escalation Calibration](Escalation%20Calibration.md) — Opportunity entry is reversible, so the agent resolves ambiguous cases itself: it reframes, tags confidence, records the Opportunity, and reports the call so the PM can correct it.

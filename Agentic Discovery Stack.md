@@ -2,7 +2,7 @@
 
 > The complete Obsidian + Linear replacement for Jira Product Discovery. Built for agentic teams doing continuous discovery without a separate SaaS tool.
 
-**See also:** [[Agentic PM Playbook]] for philosophy and workflows. [[Agentic PM — Agent Capability Framework]] for skill definitions. [The Loop](guides/the-loop.md) for the level definitions, rules, and ID formats this stack implements.
+**See also:** [Agentic PM Playbook](Agentic%20PM%20Playbook.md) for philosophy and workflows. [Agentic PM — Agent Capability Framework](Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md) for skill definitions. [The Loop](guides/the-loop.md) for the level definitions, rules, and ID formats this stack implements.
 
 ---
 

@@ -1,7 +1,7 @@
 # Team Role Profile — Product Manager
 
 **Agent file:** `agents/pm.md`
-**Companion to:** [[Agentic PM Playbook]] · [[Agentic PM — Agent Capability Framework]]
+**Companion to:** [Agentic PM Playbook](../Agentic%20PM%20Playbook.md) · [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md)
 **Last updated:** 2026-05-14
 
 ---
@@ -61,7 +61,7 @@ support for Test design and Layer 4 metacognition baked into its system prompt.
 
 ## Escalation Rules
 
-Act, then report. See [[Autonomy Policy]].
+Act, then report. See [Autonomy Policy](../Autonomy%20Policy.md).
 
 **Proceeds autonomously (reversible):**
 - Synthesis, clustering, new Opportunities and Outcomes, and tree restructuring

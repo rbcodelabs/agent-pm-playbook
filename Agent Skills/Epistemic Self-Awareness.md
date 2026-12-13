@@ -3,7 +3,7 @@
 > The meta-skill of knowing what good PM work looks like well enough to critique the agent's own outputs — applying Torres/Cagan frameworks and the Loop quality gates as filters rather than as generation templates.
 
 **Layer:** 4 — Judgment, Escalation & Metacognition
-**Companion:** [[Agentic PM — Agent Capability Framework]] · [The Loop](../guides/the-loop.md)
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md) · [The Loop](../guides/the-loop.md)
 
 ---
 
@@ -124,11 +124,11 @@ Agent's self-review:
 
 ## Connected Skills
 
-[[Confidence Tagging]] — self-awareness is what makes confidence tags accurate rather than mechanical
-[[Escalation Calibration]] — self-awareness about the limits of the agent's own judgment is what drives good escalation decisions
-[[Bias Detection]] — detecting bias in one's own synthesis is the hardest application of epistemic self-awareness
-[[Audience Translation]] — knowing when a finding can't be translated without loss requires meta-level awareness of the finding's complexity
-[[Proactive Surfacing]] — knowing what's worth surfacing requires understanding what "matters" relative to the framework
-[[Assumption Decomposition]] — self-awareness drives the agent to check its own assumptions, not just the team's
-[[Null Hypothesis Awareness]] — a self-aware agent checks whether its Test designs have real null conditions before delivering them
-[[Result Interpretation]] — interpreting results requires the agent to check its own interpretive leaps against what the data can actually support
+[Confidence Tagging](Confidence%20Tagging.md) — self-awareness is what makes confidence tags accurate rather than mechanical
+[Escalation Calibration](Escalation%20Calibration.md) — self-awareness about the limits of the agent's own judgment is what drives good escalation decisions
+[Bias Detection](Bias%20Detection.md) — detecting bias in one's own synthesis is the hardest application of epistemic self-awareness
+[Audience Translation](Audience%20Translation.md) — knowing when a finding can't be translated without loss requires meta-level awareness of the finding's complexity
+[Proactive Surfacing](Proactive%20Surfacing.md) — knowing what's worth surfacing requires understanding what "matters" relative to the framework
+[Assumption Decomposition](Assumption%20Decomposition.md) — self-awareness drives the agent to check its own assumptions, not just the team's
+[Null Hypothesis Awareness](Null%20Hypothesis%20Awareness.md) — a self-aware agent checks whether its Test designs have real null conditions before delivering them
+[Result Interpretation](Result%20Interpretation.md) — interpreting results requires the agent to check its own interpretive leaps against what the data can actually support

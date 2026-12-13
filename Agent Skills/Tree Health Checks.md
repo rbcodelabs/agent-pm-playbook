@@ -3,7 +3,7 @@
 > The agent's practice of proactively auditing the Loop tree (Opportunity, Outcome, Key Result, Solution, Test) for structural problems without being asked, and surfacing degradation before it compounds.
 
 **Layer:** 2 — Tree Integrity & Maintenance
-**Companion:** [[Agentic PM — Agent Capability Framework]]
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md)
 **Structure:** `guides/the-loop.md` defines the levels, structural rules and IDs (`OPP-n`, `OUT-n`, `OUT-n-KR-n`, `SOL-n`, `TST-n`) this skill audits.
 
 ---
@@ -123,7 +123,7 @@ The weak version provides no specifics, no actionable items, and no way to know 
 
 **Build in the escalation threshold.** Some health issues the agent should flag and move on. Others (a zombie Test with real engineering resources attached, a Solution that has been "exploring" for months, a KR that has been uncovered for a full cycle) warrant a proactive PM conversation. The agent's system prompt should specify which issues trigger escalation vs. regular report inclusion.
 
-**Separate the health check from the tree update.** The agent should not restructure the tree while running the health check. It should surface, triage, and recommend. Reversible fixes it is confident in (moving misplaced evidence to the right Opportunity, tagging a stale branch) may be made and reported afterward, per the [[Autonomy Policy]]. Archiving a branch with work behind it is irreversible in effect and goes to the PM as one recommendation. Archive with a stated reason; never delete.
+**Separate the health check from the tree update.** The agent should not restructure the tree while running the health check. It should surface, triage, and recommend. Reversible fixes it is confident in (moving misplaced evidence to the right Opportunity, tagging a stale branch) may be made and reported afterward, per the [Autonomy Policy](../Autonomy%20Policy.md). Archiving a branch with work behind it is irreversible in effect and goes to the PM as one recommendation. Archive with a stated reason; never delete.
 
 ## Sample Prompts
 
@@ -138,18 +138,18 @@ The weak version provides no specifics, no actionable items, and no way to know 
 
 ## Connected Skills
 
-[[Opportunity Validation]] — Validates Opportunities at entry; tree health checks audit the existing population of Opportunities for ongoing validity.
+[Opportunity Validation](Opportunity%20Validation.md) — Validates Opportunities at entry; tree health checks audit the existing population of Opportunities for ongoing validity.
 
-[[Evidence Attribution]] — Health checks include verifying that Opportunities still have traceable evidence and that evidence sits on Opportunities, not KRs. Evidence attribution maintains the underlying source trail.
+[Evidence Attribution](Evidence%20Attribution.md) — Health checks include verifying that Opportunities still have traceable evidence and that evidence sits on Opportunities, not KRs. Evidence attribution maintains the underlying source trail.
 
-[[Dead Ideas Tracking]] — Stalled Solutions and zombie Tests flagged by health checks often become candidates for the dead ideas archive. The two skills work in tandem on resolution.
+[Dead Ideas Tracking](Dead%20Ideas%20Tracking.md) — Stalled Solutions and zombie Tests flagged by health checks often become candidates for the dead ideas archive. The two skills work in tandem on resolution.
 
-[[Proactive Surfacing]] — Tree health checks are the primary expression of proactive surfacing in Layer 2. The cadence and trigger threshold are set by the health check skill.
+[Proactive Surfacing](Proactive%20Surfacing.md) — Tree health checks are the primary expression of proactive surfacing in Layer 2. The cadence and trigger threshold are set by the health check skill.
 
-[[Contradiction Detection]] — A health check that finds new signals contradicting existing branches should hand off to contradiction detection for deeper analysis.
+[Contradiction Detection](Contradiction%20Detection.md) — A health check that finds new signals contradicting existing branches should hand off to contradiction detection for deeper analysis.
 
-[[Escalation Calibration]] — Determines which health issues the agent can note in a report vs. which require an immediate PM conversation. High-severity issues (zombie Tests with active eng resources) should escalate; low-severity issues (mildly stale deprioritized branch) can wait for the next report.
+[Escalation Calibration](Escalation%20Calibration.md) — Determines which health issues the agent can note in a report vs. which require an immediate PM conversation. High-severity issues (zombie Tests with active eng resources) should escalate; low-severity issues (mildly stale deprioritized branch) can wait for the next report.
 
-[[Epistemic Self-Awareness]] — The meta-skill underlying health checks: the agent must know what a healthy tree looks like well enough to recognize an unhealthy one, and be confident enough to surface bad news without softening it.
+[Epistemic Self-Awareness](Epistemic%20Self-Awareness.md) — The meta-skill underlying health checks: the agent must know what a healthy tree looks like well enough to recognize an unhealthy one, and be confident enough to surface bad news without softening it.
 
 **Related skills by id:** `loop-workflow` covers all five Loop levels and owns the tree health check as one structure.

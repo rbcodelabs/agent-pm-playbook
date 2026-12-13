@@ -3,7 +3,7 @@
 > The skill of extracting customer needs, pains, and desires from interview transcripts — preserving verbatim evidence, distinguishing surface complaint from underlying need, and mapping signals to the Loop tree (Opportunities first, Solutions and Tests where a signal is specific to them) without forcing them.
 
 **Layer:** 1 — Synthesis & Signal Processing
-**Companion:** [[Agentic PM — Agent Capability Framework]]
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md)
 
 ---
 
@@ -140,18 +140,18 @@ Read this transcript and identify any moments where the customer requests a spec
 
 ## Connected Skills
 
-[[Signal Clustering]] — Transcript synthesis produces individual signals; clustering aggregates them across multiple transcripts into Opportunity themes, the root level of the tree.
+[Signal Clustering](Signal%20Clustering.md) — Transcript synthesis produces individual signals; clustering aggregates them across multiple transcripts into Opportunity themes, the root level of the tree.
 
-[[Contradiction Detection]] — Synthesis should flag when a new signal challenges an existing Opportunity framing or Solution assumption; this is only possible if synthesis preserves the evidence clearly enough to compare.
+[Contradiction Detection](Contradiction%20Detection.md) — Synthesis should flag when a new signal challenges an existing Opportunity framing or Solution assumption; this is only possible if synthesis preserves the evidence clearly enough to compare.
 
-[[Evidence Attribution]] — Every Opportunity in the tree should trace back to specific synthesis outputs, as should any Solution or Test evidence; this skill is what makes attribution possible.
+[Evidence Attribution](Evidence%20Attribution.md) — Every Opportunity in the tree should trace back to specific synthesis outputs, as should any Solution or Test evidence; this skill is what makes attribution possible.
 
-[[Longitudinal Pattern Tracking]] — Synthesis produces the dated signal records that longitudinal tracking operates on across cycles.
+[Longitudinal Pattern Tracking](Longitudinal%20Pattern%20Tracking.md) — Synthesis produces the dated signal records that longitudinal tracking operates on across cycles.
 
-[[Confidence Tagging]] — Synthesis is where confidence levels first get assigned; they propagate through clustering and into the tree.
+[Confidence Tagging](Confidence%20Tagging.md) — Synthesis is where confidence levels first get assigned; they propagate through clustering and into the tree.
 
-[[Bias Detection]] — Synthesis is where corpus gaps first become visible — if all your transcripts are from churned users, synthesis is where that should be flagged.
+[Bias Detection](Bias%20Detection.md) — Synthesis is where corpus gaps first become visible — if all your transcripts are from churned users, synthesis is where that should be flagged.
 
-[[Epistemic Self-Awareness]] — The meta-skill that underlies good synthesis: knowing the difference between what you observed and what you concluded.
+[Epistemic Self-Awareness](Epistemic%20Self-Awareness.md) — The meta-skill that underlies good synthesis: knowing the difference between what you observed and what you concluded.
 
 The `loop-workflow` skill covers the Loop tree, and is where synthesized signals are registered once mapped.

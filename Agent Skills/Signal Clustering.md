@@ -3,7 +3,7 @@
 > The skill of grouping disparate customer signals — from interviews, support tickets, NPS comments, app reviews — into coherent Opportunities, the root level of the Loop tree, without collapsing nuance or forcing premature abstraction.
 
 **Layer:** 1 — Synthesis & Signal Processing
-**Companion:** [[Agentic PM — Agent Capability Framework]]
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md)
 
 ---
 
@@ -159,18 +159,18 @@ Flag your three weakest cluster memberships — the individual signal-to-cluster
 
 ## Connected Skills
 
-[[Transcript Synthesis]] — Synthesis produces the individual signals that clustering aggregates. The quality of clustering is bounded by the quality of synthesis.
+[Transcript Synthesis](Transcript%20Synthesis.md) — Synthesis produces the individual signals that clustering aggregates. The quality of clustering is bounded by the quality of synthesis.
 
-[[Contradiction Detection]] — Clustering can reveal when a new signal cluster conflicts with an existing Opportunity or a Solution assumption; this should trigger the contradiction detection skill.
+[Contradiction Detection](Contradiction%20Detection.md) — Clustering can reveal when a new signal cluster conflicts with an existing Opportunity or a Solution assumption; this should trigger the contradiction detection skill.
 
-[[Longitudinal Pattern Tracking]] — Clustering results dated and tagged become the input for tracking how Opportunity themes strengthen, weaken, or shift across cycles.
+[Longitudinal Pattern Tracking](Longitudinal%20Pattern%20Tracking.md) — Clustering results dated and tagged become the input for tracking how Opportunity themes strengthen, weaken, or shift across cycles.
 
-[[Opportunity Validation]] — Clustering produces candidate Opportunities; validation is the process of evaluating whether they meet the bar for entering the tree.
+[Opportunity Validation](Opportunity%20Validation.md) — Clustering produces candidate Opportunities; validation is the process of evaluating whether they meet the bar for entering the tree.
 
-[[Evidence Attribution]] — Each cluster should have a clear evidence map; attribution makes the cluster's support legible on the Opportunity, and on any Solution or Test it bears on.
+[Evidence Attribution](Evidence%20Attribution.md) — Each cluster should have a clear evidence map; attribution makes the cluster's support legible on the Opportunity, and on any Solution or Test it bears on.
 
-[[Bias Detection]] — Clustering is where corpus composition bias becomes consequential — if all signals are from one segment, cluster confidence should reflect that.
+[Bias Detection](Bias%20Detection.md) — Clustering is where corpus composition bias becomes consequential — if all signals are from one segment, cluster confidence should reflect that.
 
-[[Confidence Tagging]] — Cluster-level confidence is one of the most important places this skill is exercised.
+[Confidence Tagging](Confidence%20Tagging.md) — Cluster-level confidence is one of the most important places this skill is exercised.
 
 The `loop-workflow` skill covers the Loop tree, and is where a cluster that passes validation is registered as an `OPP-n`.

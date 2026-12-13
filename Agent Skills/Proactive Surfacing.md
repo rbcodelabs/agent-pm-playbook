@@ -3,7 +3,7 @@
 > The skill of identifying and surfacing information the PM didn't ask for but would want to know — tree-health issues at any of the five Loop levels and cycle-scoped KR risk — calibrated to avoid noise while catching things that would otherwise compound silently.
 
 **Layer:** 4 — Judgment, Escalation & Metacognition
-**Companion:** [[Agentic PM — Agent Capability Framework]] · [The Loop](../guides/the-loop.md)
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md) · [The Loop](../guides/the-loop.md)
 
 ---
 
@@ -136,10 +136,10 @@ With an explicit watch list, surfacing is systematic rather than dependent on th
 
 ## Connected Skills
 
-[[Escalation Calibration]] — the overlap between proactive surfacing and escalation: both require knowing when to speak up
-[[Longitudinal Pattern Tracking]] — the longitudinal view is what makes slow drift visible and surfaceable
-[[Contradiction Detection]] — contradictions are one of the most important categories of things to surface proactively
-[[Tree Health Checks]] — systematic tree reviews across all five levels are the scheduled version of what proactive surfacing does continuously
-[[Dead Ideas Tracking]] — surfacing candidates for archiving, with a recorded reason, is a common proactive output
-[[Confidence Tagging]] — surfacing confidence changes, at any level of the tree, is a key proactive surfacing category
-[[Epistemic Self-Awareness]] — the meta-skill that calibrates what's worth surfacing vs. what's noise
+[Escalation Calibration](Escalation%20Calibration.md) — the overlap between proactive surfacing and escalation: both require knowing when to speak up
+[Longitudinal Pattern Tracking](Longitudinal%20Pattern%20Tracking.md) — the longitudinal view is what makes slow drift visible and surfaceable
+[Contradiction Detection](Contradiction%20Detection.md) — contradictions are one of the most important categories of things to surface proactively
+[Tree Health Checks](Tree%20Health%20Checks.md) — systematic tree reviews across all five levels are the scheduled version of what proactive surfacing does continuously
+[Dead Ideas Tracking](Dead%20Ideas%20Tracking.md) — surfacing candidates for archiving, with a recorded reason, is a common proactive output
+[Confidence Tagging](Confidence%20Tagging.md) — surfacing confidence changes, at any level of the tree, is a key proactive surfacing category
+[Epistemic Self-Awareness](Epistemic%20Self-Awareness.md) — the meta-skill that calibrates what's worth surfacing vs. what's noise

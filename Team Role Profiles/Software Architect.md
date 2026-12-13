@@ -80,7 +80,7 @@ deprecated ADRs document *why* the decision changed.
 - Schema reviews and data model feedback
 - Diagramming existing or proposed systems
 
-**Asks first (irreversible — see [[Autonomy Policy]]):**
+**Asks first (irreversible — see [Autonomy Policy](../Autonomy%20Policy.md)):**
 - New paid infrastructure or vendor spend
 - Breaking changes to interfaces external consumers depend on
 

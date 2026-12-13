@@ -3,7 +3,7 @@
 > Designing Tests that are genuinely falsifiable: failure is a clearly defined, recognizable outcome, not merely the absence of the positive result.
 
 **Layer:** 3 — Test & Assumption Reasoning
-**Companion:** [[Agentic PM — Agent Capability Framework]]
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md)
 **Structure:** `guides/the-loop.md`. A Test (`TST-n`) is falsifiable by definition: it targets one assumption of one Solution, and its success and failure criteria are written before it runs.
 
 ---
@@ -127,10 +127,10 @@ The strong output makes the null hypothesis explicit, calibrates the threshold a
 
 ## Connected Skills
 
-- [[Assumption Decomposition]] — identifies which Solution assumption the Test should be designed to falsify
-- [[Test Minimalism]] — ensures the falsifiable Test is also the smallest Test that can produce the signal
-- [[Result Interpretation]] — reads outcomes against the pre-defined null hypothesis without post-hoc reframing, and carries the result up the tree
-- [[Confidence Tagging]] — assigns confidence levels that account for whether the Test was properly falsifiable
-- [[Bias Detection]] — catches when Test designs are structured to confirm rather than challenge
-- [[Epistemic Self-Awareness]] — enables the agent to flag when success thresholds are unanchored to known baselines
-- [[Evidence Attribution]] — ensures Test results are tracked against the specific Solution assumption they were designed to test
+- [Assumption Decomposition](Assumption%20Decomposition.md) — identifies which Solution assumption the Test should be designed to falsify
+- [Test Minimalism](Test%20Minimalism.md) — ensures the falsifiable Test is also the smallest Test that can produce the signal
+- [Result Interpretation](Result%20Interpretation.md) — reads outcomes against the pre-defined null hypothesis without post-hoc reframing, and carries the result up the tree
+- [Confidence Tagging](Confidence%20Tagging.md) — assigns confidence levels that account for whether the Test was properly falsifiable
+- [Bias Detection](Bias%20Detection.md) — catches when Test designs are structured to confirm rather than challenge
+- [Epistemic Self-Awareness](Epistemic%20Self-Awareness.md) — enables the agent to flag when success thresholds are unanchored to known baselines
+- [Evidence Attribution](Evidence%20Attribution.md) — ensures Test results are tracked against the specific Solution assumption they were designed to test

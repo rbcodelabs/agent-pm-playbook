@@ -2,12 +2,12 @@
 
 > How to move from idea to scale with confidence, spending only what each question needs.
 
-**Part of:** [[Agentic PM Playbook]]
+**Part of:** [Agentic PM Playbook](Agentic%20PM%20Playbook.md)
 **Last updated:** 2026-05-15
-**See also:** [[Discovery Health Metrics]], [[PM Tool Integration Guide]], [[Signal Ledger]], [[Autonomy Policy]]
+**See also:** [Discovery Health Metrics](Discovery%20Health%20Metrics.md), [PM Tool Integration Guide](PM%20Tool%20Integration%20Guide.md), [Signal Ledger](Signal%20Ledger.md), [Autonomy Policy](Autonomy%20Policy.md)
 
 > [!note] Gates are assessments, not blocks
-> Per the [[Autonomy Policy]], agents check these criteria honestly and act on the result:
+> Per the [Autonomy Policy](Autonomy%20Policy.md), agents check these criteria honestly and act on the result:
 > advance the stage when criteria are met; when they are not, say so plainly, record the
 > risk, and draft the cheapest Test. Archiving a Solution, recruiting participants, and
 > spending money still need a human.
@@ -237,7 +237,7 @@ Engineers who want to build are not wrong. Point that energy at the smallest rea
 
 ## How This Maps to Your PM Tool
 
-The stages above map directly to the status workflows in [[PM Tool Integration Guide]]. Whatever the provider, preserve the Loop parent chain and stable IDs (`OPP-n`, `OUT-n`, `OUT-n-KR-n`, `SOL-n`, `TST-n`); see [The Loop](guides/the-loop.md).
+The stages above map directly to the status workflows in [PM Tool Integration Guide](PM%20Tool%20Integration%20Guide.md). Whatever the provider, preserve the Loop parent chain and stable IDs (`OPP-n`, `OUT-n`, `OUT-n-KR-n`, `SOL-n`, `TST-n`); see [The Loop](guides/the-loop.md).
 
 **JPD + Jira:**
 
@@ -286,9 +286,9 @@ Current Test status: [PASTE if in Testing]
 
 ## Connected Docs
 
-- [[Agentic PM Playbook]] — Section 3.5 (Assumption Mapping and Test Design; older copies may title it "Experiment Design")
-- [[Discovery Health Metrics]] — tree health and evidence quality thresholds that feed into the gate criteria
-- [[Signal Ledger]] — the source of signal counts and confidence levels used at each gate
-- [[PM Tool Integration Guide]] — status workflow mapping for JPD and Linear
-- [[Agentic PM — Agent Capability Framework]] — Test Minimalism and Null Hypothesis Awareness skills
+- [Agentic PM Playbook](Agentic%20PM%20Playbook.md) — Section 3.5 (Assumption Mapping and Test Design; older copies may title it "Experiment Design")
+- [Discovery Health Metrics](Discovery%20Health%20Metrics.md) — tree health and evidence quality thresholds that feed into the gate criteria
+- [Signal Ledger](Signal%20Ledger.md) — the source of signal counts and confidence levels used at each gate
+- [PM Tool Integration Guide](PM%20Tool%20Integration%20Guide.md) — status workflow mapping for JPD and Linear
+- [Agentic PM — Agent Capability Framework](Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md) — Test Minimalism and Null Hypothesis Awareness skills
 - [The Loop](guides/the-loop.md) — the levels, parent rules, and IDs these gates operate on

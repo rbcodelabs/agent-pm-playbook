@@ -1,8 +1,8 @@
 # Signal Ledger
 
-> The persistent, dated log of discovery synthesis outputs. The memory layer that makes [[Longitudinal Pattern Tracking]] possible.
+> The persistent, dated log of discovery synthesis outputs. The memory layer that makes [Longitudinal Pattern Tracking](Agent%20Skills/Longitudinal%20Pattern%20Tracking.md) possible.
 
-**Part of:** [[Agentic PM Playbook]]
+**Part of:** [Agentic PM Playbook](Agentic%20PM%20Playbook.md)
 **Last updated:** 2026-05-15
 
 ---
@@ -105,18 +105,18 @@ Copy-paste this for each new entry. Use a horizontal rule (`---`) to separate en
 
 1. Complete synthesis (using the pm-signal-synthesis skill or your own prompt).
 2. Log the entry using the template above. One entry per session. Do not batch multiple sessions into one entry — date granularity matters for longitudinal analysis.
-3. Run a longitudinal check: compare this session's clusters against the prior four weeks of ledger entries. Use the longitudinal check prompt from [[Longitudinal Pattern Tracking]].
+3. Run a longitudinal check: compare this session's clusters against the prior four weeks of ledger entries. Use the longitudinal check prompt from [Longitudinal Pattern Tracking](Agent%20Skills/Longitudinal%20Pattern%20Tracking.md).
 4. Update Opportunity mappings: if a cluster reaches Medium+ confidence and is currently Unmapped, create a new Opportunity (the root of a branch) or attach it to an existing one. Evidence then flows up: it raises the Opportunity's confidence, which informs the Outcomes pursuing it and the Solutions beneath them. It never flows down to override a KR.
 5. Note anything worth watching in the Session Notes field before closing.
 
 ### Monthly
 
 1. Collect the past 90 days of ledger entries.
-2. Run the monthly trends briefing prompt from [[Longitudinal Pattern Tracking]].
+2. Run the monthly trends briefing prompt from [Longitudinal Pattern Tracking](Agent%20Skills/Longitudinal%20Pattern%20Tracking.md).
 3. Review output with the tree: promote high-trajectory Opportunities (draft an Outcome and KRs for them), archive stale ones with a reason, flag intensity escalations as potential retention risks.
 4. Update Opportunity confidence levels based on the trends briefing, and re-check the Outcomes and Solutions beneath any Opportunity whose evidence shifted.
 
-The longitudinal check prompt and the monthly trends briefing prompt both live in [[Longitudinal Pattern Tracking]] under "Sample Prompts."
+The longitudinal check prompt and the monthly trends briefing prompt both live in [Longitudinal Pattern Tracking](Agent%20Skills/Longitudinal%20Pattern%20Tracking.md) under "Sample Prompts."
 
 ---
 
@@ -212,8 +212,8 @@ Keep entries most-recent-first. Add a horizontal rule between entries. Apply the
 
 ## See Also
 
-[[Longitudinal Pattern Tracking]] — the skill doc that explains why this artifact exists, what good longitudinal analysis looks like, and the full set of prompts for longitudinal checks and monthly trends briefings.
+[Longitudinal Pattern Tracking](Agent%20Skills/Longitudinal%20Pattern%20Tracking.md) — the skill doc that explains why this artifact exists, what good longitudinal analysis looks like, and the full set of prompts for longitudinal checks and monthly trends briefings.
 
-[[PM Tool Integration Guide]] — tool-by-tool setup guidance for the full agentic PM stack.
+[PM Tool Integration Guide](PM%20Tool%20Integration%20Guide.md) — tool-by-tool setup guidance for the full agentic PM stack.
 
-[[Agentic PM Playbook]] (Section 3.2) — the continuous discovery workflow this ledger supports.
+[Agentic PM Playbook](Agentic%20PM%20Playbook.md) (Section 3.2) — the continuous discovery workflow this ledger supports.

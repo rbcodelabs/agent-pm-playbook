@@ -3,7 +3,7 @@
 > One rule for every agent and skill in this playbook: **act, then report.** Ask a
 > human first only when the action cannot be taken back.
 
-**Companion to:** [[Agentic PM Playbook]] · [[Agentic PM — Agent Capability Framework]]
+**Companion to:** [Agentic PM Playbook](Agentic%20PM%20Playbook.md) · [Agentic PM — Agent Capability Framework](Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md)
 
 This policy overrides any older per-skill instruction to "surface and ask", "get approval
 before", or "stop until" for work that is reversible. A skill may add a concrete technical

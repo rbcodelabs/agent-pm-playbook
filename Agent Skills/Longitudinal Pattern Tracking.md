@@ -3,7 +3,7 @@
 > The skill of noticing drift in customer language, need frequency, or pain intensity over time — recognizing when an Opportunity is gaining momentum, fading, or fundamentally changing character across weeks, months, and cycles of discovery — and of tracking how the Outcomes, Key Results, Solutions, and Tests beneath it carry that story forward.
 
 **Layer:** 1 — Synthesis & Signal Processing
-**Companion:** [[Agentic PM — Agent Capability Framework]]
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md)
 
 ---
 
@@ -193,20 +193,20 @@ Current tree: [PASTE]
 
 ## Connected Skills
 
-[[Transcript Synthesis]] — Synthesis is what generates the signal records that the ledger stores; the quality of longitudinal tracking is bounded by the quality of synthesis.
+[Transcript Synthesis](Transcript%20Synthesis.md) — Synthesis is what generates the signal records that the ledger stores; the quality of longitudinal tracking is bounded by the quality of synthesis.
 
-[[Signal Clustering]] — Longitudinal tracking operates on clusters over time; a cluster's frequency trend is only meaningful if the cluster was defined consistently across sessions.
+[Signal Clustering](Signal%20Clustering.md) — Longitudinal tracking operates on clusters over time; a cluster's frequency trend is only meaningful if the cluster was defined consistently across sessions.
 
-[[Contradiction Detection]] — Longitudinal tracking often reveals contradictions that are invisible in a single session — a pattern that contradicts an existing Opportunity claim, Outcome, or Solution assumption only becomes clear when viewed across time.
+[Contradiction Detection](Contradiction%20Detection.md) — Longitudinal tracking often reveals contradictions that are invisible in a single session — a pattern that contradicts an existing Opportunity claim, Outcome, or Solution assumption only becomes clear when viewed across time.
 
-[[Opportunity Validation]] — Longitudinal tracking directly informs Opportunity validation: a pain that is declining in frequency may need to be re-validated; a pain that is escalating may need a new Outcome.
+[Opportunity Validation](Opportunity%20Validation.md) — Longitudinal tracking directly informs Opportunity validation: a pain that is declining in frequency may need to be re-validated; a pain that is escalating may need a new Outcome.
 
-[[Dead Ideas Tracking]] — Stale Opportunities, Solutions, and Tests surfaced by longitudinal tracking become candidates for the dead ideas archive.
+[Dead Ideas Tracking](Dead%20Ideas%20Tracking.md) — Stale Opportunities, Solutions, and Tests surfaced by longitudinal tracking become candidates for the dead ideas archive.
 
-[[Confidence Tagging]] — Confidence on Opportunities should be updated based on longitudinal trends; a medium-confidence Opportunity with a sharply rising frequency trend warrants a confidence upgrade.
+[Confidence Tagging](Confidence%20Tagging.md) — Confidence on Opportunities should be updated based on longitudinal trends; a medium-confidence Opportunity with a sharply rising frequency trend warrants a confidence upgrade.
 
-[[Proactive Surfacing]] — The best longitudinal tracking outputs are surfaced proactively — the PM doesn't ask "is anything changing?" The agent tells them.
+[Proactive Surfacing](Proactive%20Surfacing.md) — The best longitudinal tracking outputs are surfaced proactively — the PM doesn't ask "is anything changing?" The agent tells them.
 
-[[Bias Detection]] — Longitudinal tracking can surface corpus bias over time — if the signal mix has been predominantly one customer type for three months, that's a structural issue the PM should know about.
+[Bias Detection](Bias%20Detection.md) — Longitudinal tracking can surface corpus bias over time — if the signal mix has been predominantly one customer type for three months, that's a structural issue the PM should know about.
 
 The `loop-workflow` skill covers cycle scoping and check-ins for the Outcome and Key Result levels and the Opportunity, Solution, and Test levels; this skill supplies the cross-cycle history both rely on.

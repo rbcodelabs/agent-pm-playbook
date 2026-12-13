@@ -172,11 +172,18 @@ Skills provided by the `agentic-pm` plugin include:
 | `pm-setup` | Configures profiles, capability providers, connections, and provider-aware scaffolding |
 | `scheduled-product-operations` | Installs one recurring job that checks every area, builds one checklist, and executes safe actionable work on every run |
 | `human-review-workflow` | Routes asynchronous product decisions, including tracking-only Compass Decisions that stop for human judgment without auto-applying actions |
+| `build-authorization` | Carries one explicit human scope approval through one Task-claimed worker to a tested PR |
 | `delivery-completion-watcher` | Reconciles merged PRs and verified production delivery back into product, roadmap, and capacity state |
 | `pm-coach` | Thinking partner for discovery, tree review, Test design |
 | `loop-workflow` | The whole Loop: build and health-check the tree, run Outcome and KR cycles and check-ins, close the loop, and convert legacy OKR/OST data |
+| `experiment-workflow` | Design, run, and close assumption Tests linked to Solutions and Key Results |
 | `pm-signal-synthesis` | Turn interviews, tickets, and reviews into tree-ready Opportunity clusters |
 | `investment-gate` | Assess readiness against the Progressive Investment ladder |
+| `roadmap-workflow` | Manage evidence-backed Later, Next, and Now horizons with explicit capacity gates |
+| `status-report-workflow` | Generate read-only cross-provider product status reports from live state |
+| `compass-workflow` | Maintain Compass discovery and product state while preserving Loop parent chains |
+| `compass-feedback-triage` | Triage open Compass feedback into Opportunities, links, or follow-up actions |
+| `compass-resolver` | Deliver an approved Compass roadmap item end-to-end through a tested PR |
 | `jira-workflow` | Create and update Jira issues from discovery artifacts |
 | `agentic-pm` | Full-cycle PM workflow orchestration |
 | `release-manager` | Triage, merge, and ship open PRs |

@@ -3,7 +3,7 @@
 > The practice of explicitly signaling what the agent is certain about, uncertain about, and what evidence would change its conclusion — attached to every substantive output and carried at each level of the Loop tree where it applies.
 
 **Layer:** 4 — Judgment, Escalation & Metacognition
-**Companion:** [[Agentic PM — Agent Capability Framework]] · [The Loop](../guides/the-loop.md)
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md) · [The Loop](../guides/the-loop.md)
 
 ---
 
@@ -122,11 +122,11 @@ The second and third versions give the PM everything they need to calibrate thei
 
 ## Connected Skills
 
-[[Epistemic Self-Awareness]] — the meta-skill that makes confidence tagging self-correcting rather than mechanical
-[[Signal Clustering]] — where confidence tags are first assigned at the pattern level
-[[Evidence Attribution]] — the traceability practice that makes confidence tags auditable
-[[Contradiction Detection]] — surfaces the evidence that should trigger confidence downgrades
-[[Longitudinal Pattern Tracking]] — the context in which confidence tags need to be updated over time
-[[Bias Detection]] — identifies systematic reasons why a confidence tag might be inflated
-[[Escalation Calibration]] — uses confidence tags as one input to the act-and-report vs. ask-first decision
-[[Assumption Decomposition]] — the practice of making confidence visible at the assumption level
+[Epistemic Self-Awareness](Epistemic%20Self-Awareness.md) — the meta-skill that makes confidence tagging self-correcting rather than mechanical
+[Signal Clustering](Signal%20Clustering.md) — where confidence tags are first assigned at the pattern level
+[Evidence Attribution](Evidence%20Attribution.md) — the traceability practice that makes confidence tags auditable
+[Contradiction Detection](Contradiction%20Detection.md) — surfaces the evidence that should trigger confidence downgrades
+[Longitudinal Pattern Tracking](Longitudinal%20Pattern%20Tracking.md) — the context in which confidence tags need to be updated over time
+[Bias Detection](Bias%20Detection.md) — identifies systematic reasons why a confidence tag might be inflated
+[Escalation Calibration](Escalation%20Calibration.md) — uses confidence tags as one input to the act-and-report vs. ask-first decision
+[Assumption Decomposition](Assumption%20Decomposition.md) — the practice of making confidence visible at the assumption level

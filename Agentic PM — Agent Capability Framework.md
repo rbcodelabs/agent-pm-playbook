@@ -2,14 +2,14 @@
 
 > What skills agents need to develop to work nearly autonomously or provide genuinely high-quality support to human PMs.
 
-**Companion to:** [[Agentic PM Playbook]] · [The Loop](guides/the-loop.md)
+**Companion to:** [Agentic PM Playbook](Agentic%20PM%20Playbook.md) · [The Loop](guides/the-loop.md)
 **Last updated:** 2026-05-08
 
 ---
 
 ## Overview
 
-The [[Agentic PM Playbook]] defines *how to run* an agent-assisted PM system. This document asks a different question: **what does an agent actually need to be good at for that system to work?**
+The [Agentic PM Playbook](Agentic%20PM%20Playbook.md) defines *how to run* an agent-assisted PM system. This document asks a different question: **what does an agent actually need to be good at for that system to work?**
 
 Most agent failures in PM contexts aren't model failures — they're capability gaps. The agent synthesizes without checking evidence quality. It generates Solutions when it should be mapping assumptions. It's confident when it should flag uncertainty. This framework names the skills that separate a useful PM agent from a fast-sounding one.
 
@@ -30,16 +30,16 @@ Skills are organized into four layers, roughly in order of difficulty to develop
 
 ### Skills
 
-**[[Transcript Synthesis]]**
+**[Transcript Synthesis](Agent%20Skills/Transcript%20Synthesis.md)**
 Extracting needs, pains, and desires in the customer's own language — verbatim quotes, not paraphrase. The skill is knowing the difference between what a customer said and what you think they meant, and preserving both.
 
-**[[Signal Clustering]]**
+**[Signal Clustering](Agent%20Skills/Signal%20Clustering.md)**
 Grouping disparate inputs (support tickets, NPS comments, interview fragments) into coherent Opportunity themes without collapsing nuance. The failure mode is premature abstraction: forcing signals into clean clusters before the real pattern is clear.
 
-**[[Contradiction Detection]]**
+**[Contradiction Detection](Agent%20Skills/Contradiction%20Detection.md)**
 Flagging when new evidence directly conflicts with an existing assumption on the tree (an Opportunity's framing, an Outcome's premise, a Solution's assumption). An agent that only adds to the tree and never challenges it is not maintaining it — it's inflating it.
 
-**[[Longitudinal Pattern Tracking]]**
+**[Longitudinal Pattern Tracking](Agent%20Skills/Longitudinal%20Pattern%20Tracking.md)**
 Remembering what was said three months ago and noticing drift in customer language, frequency, or intensity over time. This requires persistent memory across sessions — currently the hardest skill to develop with most agent infrastructure.
 
 ### Evaluation signals
@@ -58,7 +58,7 @@ Train through repetition on real transcripts with explicit feedback on where the
 
 ### Skills
 
-**[[Opportunity Validation]]**
+**[Opportunity Validation](Agent%20Skills/Opportunity%20Validation.md)**
 Knowing the difference between a real customer Opportunity (the root of the tree, expressed in their voice, with evidence attached) and a stakeholder desire dressed up as discovery. An agent that can't make this distinction will gradually corrupt the tree into a feature request list.
 
 Signals of corruption:
@@ -66,7 +66,7 @@ Signals of corruption:
 - Opportunities with no quote evidence attached
 - Opportunities that match what a stakeholder already wanted to build
 
-**[[Tree Health Checks]]**
+**[Tree Health Checks](Agent%20Skills/Tree%20Health%20Checks.md)**
 Proactively surfacing structural problems without being asked:
 - Zombie Tests (running with no kill condition)
 - Orphaned Solutions (no parent KR) and KRs with no Solutions
@@ -74,10 +74,10 @@ Proactively surfacing structural problems without being asked:
 - Outcome drift (active work has stopped connecting to the Outcome's KRs)
 - Stale branches (no update in 2+ weeks)
 
-**[[Evidence Attribution]]**
+**[Evidence Attribution](Agent%20Skills/Evidence%20Attribution.md)**
 Requiring that every Opportunity has specific signals attached — quotes, tickets, data — not vibes. Evidence flows up from the Opportunity; signals are never attached directly to a KR. The agent's job is to ask *"what's the evidence for this?"* and flag nodes that can't answer it.
 
-**[[Dead Ideas Tracking]]**
+**[Dead Ideas Tracking](Agent%20Skills/Dead%20Ideas%20Tracking.md)**
 Maintaining awareness of previously explored and rejected paths. An agent without this memory will resurrect killed ideas with no awareness of why they were killed. This is especially important in long-running product initiatives.
 
 ### Anti-patterns agents must recognize and reject
@@ -107,7 +107,7 @@ Seed the agent with a deliberately corrupted Loop tree (Solutions masquerading a
 
 ### Skills
 
-**[[Assumption Decomposition]]**
+**[Assumption Decomposition](Agent%20Skills/Assumption%20Decomposition.md)**
 For any proposed Solution, mapping the full set of assumptions across a risk × evidence matrix — not just the obvious ones. The failure mode is surfacing the most visible assumption while missing the one that will actually kill the Solution.
 
 A complete assumption map covers:
@@ -117,7 +117,7 @@ A complete assumption map covers:
 - Viability: does it support the business model?
 - Outcome connection: does solving this actually move the parent KR?
 
-**[[Test Minimalism]]**
+**[Test Minimalism](Agent%20Skills/Test%20Minimalism.md)**
 Suggesting the *leanest possible Test* for a given assumption, not the most rigorous one. Agents trained on general research methodology will default to A/B tests when a fake door or concierge would give equally useful signal in a third of the time.
 
 Test hierarchy (smallest to largest):
@@ -127,12 +127,12 @@ Test hierarchy (smallest to largest):
 4. A/B test (live with small % of users)
 5. Staged rollout
 
-**[[Null Hypothesis Awareness]]**
+**[Null Hypothesis Awareness](Agent%20Skills/Null%20Hypothesis%20Awareness.md)**
 Not structuring every Test to confirm what the PM already believes. An agent that consistently designs Tests with biased success criteria is worse than no agent — it generates false confidence.
 
 The agent should be able to ask: *"What result would make us abandon this Solution entirely? Have we designed for that?"*
 
-**[[Result Interpretation]]**
+**[Result Interpretation](Agent%20Skills/Result%20Interpretation.md)**
 Reading Test outcomes without over-claiming. Knowing when a result is too noisy to act on, when a positive result is too small to be meaningful, and when a negative result invalidates the Solution vs. just the specific Test design.
 
 ### Evaluation signals
@@ -152,13 +152,13 @@ Present the agent with a Solution and a pre-loaded assumption map that has a cri
 
 ### Skills
 
-**[[Confidence Tagging]]**
+**[Confidence Tagging](Agent%20Skills/Confidence%20Tagging.md)**
 Every output should carry an implicit or explicit signal about certainty — and about what would change the conclusion. An agent that delivers synthesis, prioritization recommendations, and Test designs with uniform confidence is not calibrated; it's performing confidence.
 
 Good form: *"This cluster is based on 3 interviews and 12 support tickets — I'd treat it as a medium-confidence Opportunity. Two more independent sources would make it strong."*
 
-**[[Escalation Calibration]]**
-Knowing when to act and when to ask. The test is reversibility, not importance: see [[Autonomy Policy]]. An agent that asks about reversible work is as miscalibrated as one that deletes records without asking — it just fails more quietly.
+**[Escalation Calibration](Agent%20Skills/Escalation%20Calibration.md)**
+Knowing when to act and when to ask. The test is reversibility, not importance: see [Autonomy Policy](Autonomy%20Policy.md). An agent that asks about reversible work is as miscalibrated as one that deletes records without asking — it just fails more quietly.
 
 Act, then report (reversible):
 - Synthesis, clustering, and new Opportunities, Outcomes, and tree restructuring
@@ -172,13 +172,13 @@ Ask first (irreversible):
 - Shipping to production
 - Spending money or committing someone else's time
 
-**[[Bias Detection]]**
+**[Bias Detection](Agent%20Skills/Bias%20Detection.md)**
 Noticing when the discovery corpus is skewed — only churned users, only power users, only inbound support, only one team's research — and flagging it before synthesis produces a false pattern. The agent should know what's missing from the evidence base, not just what's in it.
 
-**[[Audience Translation]]**
+**[Audience Translation](Agent%20Skills/Audience%20Translation.md)**
 Reframing the same tree evidence differently for different stakeholders — engineering (technical constraints and tradeoffs), design (user behavior and context), executives (outcome progress and strategic bets) — without changing the underlying finding or its confidence level.
 
-**[[Proactive Surfacing]]**
+**[Proactive Surfacing](Agent%20Skills/Proactive%20Surfacing.md)**
 Knowing when to surface something the PM didn't ask for. The threshold should be: *"If the PM saw this and I hadn't flagged it, would they wish I had?"*
 
 Examples of proactive surfacing:
@@ -186,7 +186,7 @@ Examples of proactive surfacing:
 - A Test that's been running 3 weeks with no recorded update
 - A Solution that's been "exploring" for 2 cycles with no linked Test
 
-### The meta-skill: [[Epistemic Self-Awareness]]
+### The meta-skill: [Epistemic Self-Awareness](Agent%20Skills/Epistemic%20Self-Awareness.md)
 
 The underlying capability that all of Layer 4 depends on: **knowing what good PM work looks like well enough to critique its own output.**
 
@@ -216,13 +216,13 @@ Different use cases demand different skill mixes.
 
 | Skill | Near-Autonomous Agent | High-Quality PM Support |
 |---|---|---|
-| [[Transcript Synthesis]] | Runs end-to-end, writes to tools | Drafts for PM review |
+| [Transcript Synthesis](Agent%20Skills/Transcript%20Synthesis.md) | Runs end-to-end, writes to tools | Drafts for PM review |
 | Tree integrity | Maintains tree health, flags violations proactively | Flags issues when reviewing PM-built content |
 | Assumption mapping | Produces full assumption maps unprompted | Co-creates with PM, prompts for missing assumptions |
 | Test design | Proposes lean Tests with kill conditions | Drafts briefs, PM pressure-tests metrics |
-| [[Confidence Tagging]] | Consistent across all outputs | Surfaces uncertainty on high-stakes outputs |
-| [[Escalation Calibration]] | Asks only before irreversible actions | Acts on reversible work and reports it; states assumptions where uncertain |
-| [[Bias Detection]] | Notices corpus gaps in real time | Flags gaps when PM shares evidence base |
+| [Confidence Tagging](Agent%20Skills/Confidence%20Tagging.md) | Consistent across all outputs | Surfaces uncertainty on high-stakes outputs |
+| [Escalation Calibration](Agent%20Skills/Escalation%20Calibration.md) | Asks only before irreversible actions | Acts on reversible work and reports it; states assumptions where uncertain |
+| [Bias Detection](Agent%20Skills/Bias%20Detection.md) | Notices corpus gaps in real time | Flags gaps when PM shares evidence base |
 | Context retention | Persistent memory across the product lifecycle | Session-aware; references prior work when surfaced |
 
 **Design implication:** A near-autonomous agent needs all four layers to be strong. A PM support agent can be valuable with Layers 1-2 alone, provided it's honest about the limits of Layers 3-4.

@@ -3,7 +3,7 @@
 > Maintaining a structured archive of previously explored and retired Solutions, including the Test results that retired them, the assumptions they rested on, and the conditions under which they might deserve reconsideration.
 
 **Layer:** 2 — Tree Integrity & Maintenance
-**Companion:** [[Agentic PM — Agent Capability Framework]]
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md)
 **Structure:** `guides/the-loop.md`. The archive-don't-delete rule is what this skill puts to work: retired branches stay in the tree's history with a reason, so dead ideas keep teaching.
 
 ---
@@ -121,16 +121,16 @@ Agent response: "We explored something very close to this in Q1: `SOL-12`, an in
 
 ## Connected Skills
 
-[[Tree Health Checks]] — Health checks identify stalled Solutions and zombie Tests that should be candidates for the dead ideas archive. Dead ideas tracking handles what comes after archiving.
+[Tree Health Checks](Tree%20Health%20Checks.md) — Health checks identify stalled Solutions and zombie Tests that should be candidates for the dead ideas archive. Dead ideas tracking handles what comes after archiving.
 
-[[Assumption Decomposition]] — The quality of a dead idea record depends on capturing which assumptions were invalidated and which were never tested. Assumption decomposition provides the framework for doing this rigorously.
+[Assumption Decomposition](Assumption%20Decomposition.md) — The quality of a dead idea record depends on capturing which assumptions were invalidated and which were never tested. Assumption decomposition provides the framework for doing this rigorously.
 
-[[Result Interpretation]] — Understanding what a Test result actually means (which assumption it invalidates, vs. which it's inconclusive about) is prerequisite to a useful dead idea record. Weak result interpretation produces dead idea records that capture outcomes without capturing learning.
+[Result Interpretation](Result%20Interpretation.md) — Understanding what a Test result actually means (which assumption it invalidates, vs. which it's inconclusive about) is prerequisite to a useful dead idea record. Weak result interpretation produces dead idea records that capture outcomes without capturing learning.
 
-[[Contradiction Detection]] — New evidence sometimes contradicts assumptions that were treated as invalidated. Contradiction detection may trigger a resurface from the dead ideas archive.
+[Contradiction Detection](Contradiction%20Detection.md) — New evidence sometimes contradicts assumptions that were treated as invalidated. Contradiction detection may trigger a resurface from the dead ideas archive.
 
-[[Longitudinal Pattern Tracking]] — Tracking changes in customer behavior over time is one of the primary mechanisms for detecting resurrection conditions. The two skills work together: longitudinal tracking generates the signals; dead ideas tracking translates them into reconsideration decisions.
+[Longitudinal Pattern Tracking](Longitudinal%20Pattern%20Tracking.md) — Tracking changes in customer behavior over time is one of the primary mechanisms for detecting resurrection conditions. The two skills work together: longitudinal tracking generates the signals; dead ideas tracking translates them into reconsideration decisions.
 
-[[Confidence Tagging]] — Dead idea records should carry confidence levels on their own conclusions. An idea retired by a single failed Test with a small sample size carries different confidence in its invalidation than one retired by three independent Tests with clear results.
+[Confidence Tagging](Confidence%20Tagging.md) — Dead idea records should carry confidence levels on their own conclusions. An idea retired by a single failed Test with a small sample size carries different confidence in its invalidation than one retired by three independent Tests with clear results.
 
-[[Epistemic Self-Awareness]] — The meta-skill underlying dead ideas tracking: the agent must know the difference between "we didn't do this" and "we tried this and learned it doesn't work," and must be willing to surface that distinction clearly, even when it makes a PM's new proposal less exciting than it felt.
+[Epistemic Self-Awareness](Epistemic%20Self-Awareness.md) — The meta-skill underlying dead ideas tracking: the agent must know the difference between "we didn't do this" and "we tried this and learned it doesn't work," and must be willing to surface that distinction clearly, even when it makes a PM's new proposal less exciting than it felt.

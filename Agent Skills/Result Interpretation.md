@@ -3,7 +3,7 @@
 > Reading Test outcomes accurately (classifying signal strength, resisting confirmation bias, taking only the action the evidence supports) and carrying the result up the tree.
 
 **Layer:** 3 — Test & Assumption Reasoning
-**Companion:** [[Agentic PM — Agent Capability Framework]] · [[Autonomy Policy]]
+**Companion:** [Agentic PM — Agent Capability Framework](../Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md) · [Autonomy Policy](../Autonomy%20Policy.md)
 **Structure:** `guides/the-loop.md`. A Test (`TST-n`) result is logged on the Test, updates its Solution (`SOL-n`), and from there informs the KR, Outcome and Opportunity above it.
 
 ---
@@ -21,7 +21,7 @@ Classification comes first because interpretation is where confirmation bias ope
 
 Results are read against the pre-specified criteria, not post-hoc standards. If the threshold was a 4pp lift and the result was 2.8pp, it failed to reach the threshold, even if significant, directionally positive, and exciting.
 
-The agent then makes the call (Proceed, Iterate, Retire, or "not enough to decide yet, here is the next Test"), records its reasoning and confidence, and reports it ([[Autonomy Policy]]). Ambiguity is not a reason to wait for a human; it is a reason to classify honestly and pick the cheapest action that resolves it. "We don't know yet" is a complete, valuable output when paired with the next step. Only actions that are irreversible (archiving a Solution with work behind it, exposing customers to a change, recruiting participants) go to a human, as one recommendation.
+The agent then makes the call (Proceed, Iterate, Retire, or "not enough to decide yet, here is the next Test"), records its reasoning and confidence, and reports it ([Autonomy Policy](../Autonomy%20Policy.md)). Ambiguity is not a reason to wait for a human; it is a reason to classify honestly and pick the cheapest action that resolves it. "We don't know yet" is a complete, valuable output when paired with the next step. Only actions that are irreversible (archiving a Solution with work behind it, exposing customers to a change, recruiting participants) go to a human, as one recommendation.
 
 **Results flow up the tree.** A Test is a small piece of a larger picture, and interpretation isn't finished until the result has been carried upward in order:
 
@@ -146,13 +146,13 @@ The strong output classifies first, separates supported from unsupported claims,
 
 ## Connected Skills
 
-- [[Null Hypothesis Awareness]] — the pre-specified failure conditions results are read against
-- [[Assumption Decomposition]] — the Solution assumptions the Test was designed to examine
-- [[Confidence Tagging]] — the confidence level a result's signal strength supports
-- [[Bias Detection]] — catches confirmation bias and sunk cost in interpretation
-- [[Contradiction Detection]] — surfaces results that contradict prior evidence on the Opportunity
-- [[Evidence Attribution]] — logs the result against the specific Solution assumption it tested and keeps raw evidence on Opportunities, never KRs
-- [[Epistemic Self-Awareness]] — lets the agent say "we don't know yet" when evidence is insufficient
-- [[Escalation Calibration]] — limits escalation to the irreversible follow-ups a result may trigger
-- [[Dead Ideas Tracking]] — captures what was learned when a clear negative signal retires a Solution
-- [[Tree Health Checks]] — audits whether results are actually moving up the tree and whether any KR has run out of viable Solutions
+- [Null Hypothesis Awareness](Null%20Hypothesis%20Awareness.md) — the pre-specified failure conditions results are read against
+- [Assumption Decomposition](Assumption%20Decomposition.md) — the Solution assumptions the Test was designed to examine
+- [Confidence Tagging](Confidence%20Tagging.md) — the confidence level a result's signal strength supports
+- [Bias Detection](Bias%20Detection.md) — catches confirmation bias and sunk cost in interpretation
+- [Contradiction Detection](Contradiction%20Detection.md) — surfaces results that contradict prior evidence on the Opportunity
+- [Evidence Attribution](Evidence%20Attribution.md) — logs the result against the specific Solution assumption it tested and keeps raw evidence on Opportunities, never KRs
+- [Epistemic Self-Awareness](Epistemic%20Self-Awareness.md) — lets the agent say "we don't know yet" when evidence is insufficient
+- [Escalation Calibration](Escalation%20Calibration.md) — limits escalation to the irreversible follow-ups a result may trigger
+- [Dead Ideas Tracking](Dead%20Ideas%20Tracking.md) — captures what was learned when a clear negative signal retires a Solution
+- [Tree Health Checks](Tree%20Health%20Checks.md) — audits whether results are actually moving up the tree and whether any KR has run out of viable Solutions

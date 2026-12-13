@@ -5,7 +5,7 @@
 **Influences:** Marty Cagan (SVPG), Teresa Torres (Continuous Discovery Habits)
 **Tooling:** Provider-neutral. Adapters exist for Compass (native discovery + roadmap), Jira Product Discovery, Linear, and Markdown/Obsidian.
 **Last updated:** 2026-10-01
-**See also:** [[Agentic PM — Agent Capability Framework]] — what skills agents need to develop to do this work well. [The Loop](guides/the-loop.md) — the source of truth for levels, rules, and ID formats.
+**See also:** [Agentic PM — Agent Capability Framework](Agentic%20PM%20%E2%80%94%20Agent%20Capability%20Framework.md) — what skills agents need to develop to do this work well. [The Loop](guides/the-loop.md) — the source of truth for levels, rules, and ID formats.
 
 ---
 
@@ -139,7 +139,7 @@ Two skills cover the Loop levels:
 Each Loop level has a corresponding agent workflow. The pattern is always:
 **Agent synthesizes inputs and updates the tree → reports what changed → PM corrects where judgment differs**
 
-Agents ask first only before irreversible actions ([[Autonomy Policy]]).
+Agents ask first only before irreversible actions ([Autonomy Policy](Autonomy%20Policy.md)).
 
 ---
 
@@ -325,7 +325,7 @@ Issues:
 
 For the end-to-end automation design—including asynchronous human review, early-idea
 prototype packets, decision routing, and the boundary between roadmap recommendation and
-autonomous delivery—see [[Scheduled Product Operating System]].
+autonomous delivery—see [Scheduled Product Operating System](Scheduled%20Product%20Operating%20System.md).
 
 ---
 
