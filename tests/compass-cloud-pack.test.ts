@@ -35,6 +35,7 @@ test("Compass cloud pack follows the v1 manifest and file contract", () => {
     "integration-routing",
     "investment-gate",
     "loop-workflow",
+    "orchestrator-decisions",
     "pm-coach",
     "pm-signal-synthesis",
     "qa-report-workflow",

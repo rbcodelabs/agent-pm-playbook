@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "agentic-pm-compass",
   "displayName": "Agentic PM for Compass",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "sdkCompatibility": ">=0.3.224 <0.4.0",
   "skills": [
     { "id": "agentic-pm", "path": "skills/agentic-pm/SKILL.md", "enabledByDefault": true },
@@ -11,6 +11,7 @@
     { "id": "investment-gate", "path": "skills/investment-gate/SKILL.md", "enabledByDefault": true },
     { "id": "experiment-workflow", "path": "skills/experiment-workflow/SKILL.md", "enabledByDefault": true },
     { "id": "loop-workflow", "path": "skills/loop-workflow/SKILL.md", "enabledByDefault": true },
+    { "id": "orchestrator-decisions", "path": "skills/orchestrator-decisions/SKILL.md", "enabledByDefault": true },
     { "id": "pm-coach", "path": "skills/pm-coach/SKILL.md", "enabledByDefault": true },
     { "id": "pm-signal-synthesis", "path": "skills/pm-signal-synthesis/SKILL.md", "enabledByDefault": true },
     { "id": "roadmap-workflow", "path": "skills/roadmap-workflow/SKILL.md", "enabledByDefault": true },
