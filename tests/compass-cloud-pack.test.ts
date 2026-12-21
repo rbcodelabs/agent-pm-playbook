@@ -30,6 +30,7 @@ test("Compass cloud pack follows the v1 manifest and file contract", () => {
   const value = manifest();
   const expectedSkills = [
     "agentic-pm",
+    "autonomy-policy",
     "compass-workflow",
     "experiment-workflow",
     "integration-routing",
@@ -66,14 +67,46 @@ test("Compass cloud pack follows the v1 manifest and file contract", () => {
   for (const path of filesBelow(packRoot)) assert.ok(statSync(path).size <= 256 * 1024, path);
 });
 
-test("interpretation and health checks do not imply mutation authority", () => {
+test("autonomy policy and aligned skills enforce reversibility and irreversible human-first gates", () => {
+  const autonomy = readFileSync(join(packRoot, "skills/autonomy-policy/SKILL.md"), "utf8");
+  assert.match(autonomy, /Use the host-injected active workspace and only host-provided Compass MCP tools\./);
+  assert.match(autonomy, /act, then report/i);
+  assert.match(autonomy, /destroying or archiving/i);
+  assert.match(autonomy, /reaching outside the team/i);
+  assert.match(autonomy, /merging or shipping to production/i);
+  assert.match(autonomy, /spending money or committing human time/i);
+  assert.match(autonomy, /request_decision/);
+  assert.match(autonomy, /threads_post_decision/);
+  assert.match(autonomy, /What changed/);
+  assert.match(autonomy, /What was inferred/);
+
+  const orchestrator = readFileSync(join(packRoot, "skills/orchestrator-decisions/SKILL.md"), "utf8");
+  assert.match(orchestrator, /autonomous/i);
+  assert.match(orchestrator, /user-not-present/i);
+  assert.match(orchestrator, /reversibility/i);
+  assert.match(orchestrator, /request_decision/);
+  assert.match(orchestrator, /threads_post_decision/);
+  assert.match(orchestrator, /DECISION_RECORDED/);
+  assert.match(orchestrator, /close_decision_no_action/);
+
   const experiment = readFileSync(join(packRoot, "skills/experiment-workflow/SKILL.md"), "utf8");
-  assert.match(experiment, /separate explicit user request to (?:persist|log|conclude)/i);
-  assert.match(experiment, /interpreting.*read-only/i);
+  assert.match(experiment, /autonomy-policy/);
+  assert.match(experiment, /reversible Test results proceed directly/i);
+  assert.match(experiment, /human-first gate before irreversible/i);
+  assert.doesNotMatch(experiment, /separate explicit user request to (?:persist|log|conclude)/i);
 
   const loop = readFileSync(join(packRoot, "skills/loop-workflow/SKILL.md"), "utf8");
-  assert.match(loop, /explicit user request before (?:archiving|changing).*status/i);
   assert.match(loop, /health check.*read-only/i);
+  assert.match(loop, /autonomy-policy/);
+  assert.match(loop, /reversible Loop edits/i);
+  assert.match(loop, /human-first gate before irreversible.*archiving or deleting/i);
+  assert.doesNotMatch(loop, /explicit user request before (?:archiving|changing).*status/i);
+
+  for (const skill of ["agentic-pm", "compass-workflow", "pm-signal-synthesis", "roadmap-workflow"]) {
+    const contents = readFileSync(join(packRoot, `skills/${skill}/SKILL.md`), "utf8");
+    assert.match(contents, /irreversible/i, skill);
+    assert.match(contents, /inferred assumptions/i, skill);
+  }
 });
 
 test("cloud skills rely only on host-owned Compass context and tools", () => {

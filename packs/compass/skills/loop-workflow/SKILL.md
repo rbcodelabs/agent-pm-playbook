@@ -5,7 +5,7 @@ description: Build, run, health-check, and check in on the Loop (Opportunity, Ou
 
 # Loop Workflow
 
-Read the current tree, OKR cycle, Outcomes (objectives), key results, and linked Opportunities and Solutions in the host-injected active workspace using host-provided Compass MCP tools before proposing changes. Test design lives in `experiment-workflow`.
+Read the current tree, OKR cycle, Outcomes (objectives), key results, and linked Opportunities and Solutions in the host-injected active workspace using host-provided Compass MCP tools before making or proposing changes. Test design lives in `experiment-workflow`.
 
 ## The hierarchy
 
@@ -13,7 +13,7 @@ The hierarchy is Opportunity, Outcome, Key Result, Solution, Test, with exactly 
 
 ## Health check
 
-For a health check, assess all five levels: Opportunity framing and evidence, Outcome clarity and parentage, key result quality and Solution coverage, Solution breadth and assumptions, Test velocity and tie-back, plus orphaned records and stale branches. Name every orphan (an Outcome with no Opportunity, a key result with no Solutions, a Solution with no Test or parent key result, a Test with no assumption) and every coverage gap. Show drift between active Solutions, Tests, or roadmap work and the stated key results. Cite the Compass records supporting each finding. A health check and its recommendations are read-only. Never silently prioritize a branch: present the evidence and obtain the user's product judgment before recording focus or priority changes.
+For a health check, assess all five levels: Opportunity framing and evidence, Outcome clarity and parentage, key result quality and Solution coverage, Solution breadth and assumptions, Test velocity and tie-back, plus orphaned records and stale branches. Name every orphan (an Outcome with no Opportunity, a key result with no Solutions, a Solution with no Test or parent key result, a Test with no assumption) and every coverage gap. Show drift between active Solutions, Tests, or roadmap work and the stated key results. Cite the Compass records supporting each finding. A health check and its recommendations are read-only. Never make silent priority changes: when moving from diagnosis to updates, apply reversible focus or priority edits transparently and report the evidence and any inferred assumptions.
 
 ## Check-ins and closing the loop
 
@@ -21,8 +21,8 @@ For check-ins, record the observed value, date, confidence, evidence, blockers, 
 
 ## Legacy conversion
 
-Converting a legacy objective, desired outcome, and experiment structure into the Loop means merging objective and desired outcome into one Outcome, re-rooting Opportunities above it, re-parenting Solutions to key results, and treating experiments as Tests; propose the mapping and preserve legacy IDs.
+Converting a legacy objective, desired outcome, and experiment structure into the Loop means merging objective and desired outcome into one Outcome, re-rooting Opportunities above it, re-parenting Solutions to key results, and treating experiments as Tests; preserve legacy IDs and report the mapping and any inferred assumptions.
 
 ## Mutations
 
-Require an explicit user request before archiving a branch or changing its status. Creating an Outcome or KR, changing a target, or closing a cycle requires the user's product judgment. When authorized, preserve the reason, do not erase the learning trail, and verify every mutation against the returned object.
+Follow `autonomy-policy`: reversible Loop edits—creating or updating Opportunities, Outcomes, key results, Solutions, targets, scores, links, or non-destructive status updates—proceed directly; act, then report what changed, the supporting evidence, and any inferred assumptions, verifying every mutation against the returned object. Require a human-first gate before irreversible actions: archiving or deleting a branch or record, killing a branch with work behind it, or closing a cycle. When confirmed, preserve the reason and never erase the learning trail.
