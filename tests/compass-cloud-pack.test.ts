@@ -102,7 +102,14 @@ test("autonomy policy and aligned skills enforce reversibility and irreversible 
   assert.match(loop, /human-first gate before irreversible.*archiving or deleting/i);
   assert.doesNotMatch(loop, /explicit user request before (?:archiving|changing).*status/i);
 
-  for (const skill of ["agentic-pm", "compass-workflow", "pm-signal-synthesis", "roadmap-workflow"]) {
+  for (const skill of [
+    "agentic-pm",
+    "compass-workflow",
+    "investment-gate",
+    "pm-coach",
+    "pm-signal-synthesis",
+    "roadmap-workflow",
+  ]) {
     const contents = readFileSync(join(packRoot, `skills/${skill}/SKILL.md`), "utf8");
     assert.match(contents, /irreversible/i, skill);
     assert.match(contents, /inferred assumptions/i, skill);
